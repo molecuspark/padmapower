@@ -18,10 +18,16 @@ PADMA-POWER explores a floating hydrokinetic energy platform intended to convert
 
 | Path | Contents |
 |---|---|
-| `CAD/Source/` | Editable OpenSCAD concept assembly |
-| `Simulation/` | Preliminary Python power-density calculator |
-| `Data/` | Previously modelled velocity values and calculated available power density |
-| `docs/` | Engineering status and limitations |
+| `01_Report/` | Full project report PDF |
+| `02_3D_Models/STL/` | Conceptual STL meshes |
+| `02_3D_Models/OBJ/` | OBJ mesh interchange models |
+| `02_3D_Models/SCAD/` | Editable OpenSCAD assembly source |
+| `03_Drawings/` | System block diagram |
+| `04_Graphs/` | Theoretical power-density charts |
+| `05_Images/` | Concept poster and 3D preview |
+| `06_Simulation/` | Preliminary Python calculator |
+| `07_Data/` | Modelled velocity values and derived power density |
+| `docs/` | Engineering status and validation requirements |
 
 ## Preliminary model data
 
@@ -33,19 +39,15 @@ The current dataset contains three **modelled values**, not Padma River field me
 | 0.5185 | 69.70 |
 | 1.1850 | 832.00 |
 
-The calculation is:
-
-`P/A = 0.5 × ρ × v³`
-
-using assumed freshwater density `ρ = 1000 kg/m³`. This is the kinetic power passing through a swept area per unit area before turbine extraction losses. It is **not** measured or predicted electrical output.
+The calculation is `P/A = 0.5 × ρ × v³`, using assumed freshwater density `ρ = 1000 kg/m³`. This is the kinetic power passing through a swept area per unit area before turbine extraction losses. It is **not** measured or predicted electrical output.
 
 ## Open the CAD source
 
-Open `CAD/Source/PADMA_POWER_Assembly.scad` with [OpenSCAD](https://openscad.org/). The parameters are editable, but all dimensions are provisional visualisation assumptions and are not approved fabrication dimensions.
+Open `02_3D_Models/SCAD/PADMA_POWER_Assembly.scad` with [OpenSCAD](https://openscad.org/). The dimensions are provisional visualisation assumptions, not approved fabrication dimensions.
 
 ## Important engineering limitations
 
-- Rotor geometry is a conceptual twisted ribbon, not a validated hydrodynamic blade profile.
+- Rotor geometry is conceptual and has not been validated as a hydrodynamic blade profile.
 - Dimensions and assembly geometry are illustrative.
 - Generator rating, bearings, fasteners, electrical protection, material specifications, and manufacturing tolerances are not finalized.
 - No validated CFD results, field measurements, measured electrical output, or experimental efficiency are claimed.
@@ -62,10 +64,10 @@ Do not deploy this concept in a river based on these files. Real-world testing o
 5. Conduct controlled prototype tests and document measured RPM, torque, voltage, current, and flow velocity.
 6. Compare measured results with the theoretical model and revise the design.
 
-## Contributing and project journal
+## Project journal
 
 Document actual design changes, tests, failures, and decisions with dated photographs. Do not describe planned work as completed work, and clearly distinguish simulated, calculated, and experimentally measured results.
 
 ## License
 
-The repository currently contains the MIT License added during repository creation. Review its scope before applying it to hardware designs, CAD files, or other project assets.
+The repository currently uses the MIT License. Review whether this license matches the intended licensing of hardware CAD and other project assets before public release. A dedicated open-hardware license may be more appropriate for hardware design files.
