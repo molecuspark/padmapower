@@ -1,0 +1,62 @@
+Subsystem,Parameter,Value,Units,Classification,Source_or_note
+System,Number_of_rotors,3,count,Design specification,IEEE paper Table IV
+System,Number_of_blades_per_rotor,3,count,Design specification,IEEE paper Table IV
+System,Total_blade_count,9,count,Calculated,3 rotors x 3 blades
+Turbine,Rotor_diameter,300,mm,Design specification,IEEE paper Table IV
+Turbine,Rotor_height,600,mm,Design specification,IEEE paper Table IV
+Turbine,Swept_area_per_rotor,0.18,m2,Calculated,D x H
+Turbine,Total_swept_area,0.54,m2,Calculated,3 x 0.18
+Turbine,Blade_profile,NACA 0018,,Design specification,IEEE paper Table IV
+Turbine,Blade_chord,50,mm,Design specification,IEEE paper Table IV
+Turbine,Blade_wrap,120,degree,Design specification,IEEE paper Section IV
+Turbine,Helix_angle,approximately 62,degree,Calculated,IEEE paper Section IV
+Turbine,Shaft_material,AISI 316,,Design specification,IEEE paper Table IV
+Turbine,Shaft_diameter,20,mm,Design specification,IEEE paper Table IV
+Turbine,Rotor_centre_spacing,600,mm,Design specification,2D; IEEE paper Table IV
+Turbine,Design_tip_speed_ratio,2.0,,Assumption,IEEE paper Table IV; not a measured operating result
+Turbine,Rotor_top_submergence,250,mm,Design specification,IEEE paper Table IV
+Turbine,Minimum_operating_water_depth,approximately 1500,mm,Design specification,IEEE paper Section IV
+Turbine,Rotation_layout,outer rotors counter-rotate relative to centre,,Proposed hypothesis,IEEE paper Section IV; requires flume validation
+Platform,Pontoon_count,2,count,Design specification,IEEE paper Table IV
+Platform,Pontoon_material,HDPE,,Design specification,IEEE paper Table IV
+Platform,Pontoon_outer_diameter,400,mm,Design specification,IEEE paper Table IV
+Platform,Pontoon_length,3000,mm,Design specification,Includes nose; IEEE paper Fig. 3
+Platform,Pontoon_centre_spacing,2000,mm,Design specification,IEEE paper Table IV
+Platform,Deck_dimensions,TBD,mm,Not specified,Must be designed and checked by project owner
+Platform,Pontoon_wall_thickness,TBD,mm,Not specified,Select from material/process and buoyancy design
+Platform,Freeboard_and_draft,TBD,mm,Not specified,Requires mass and stability calculation
+Mechanical,Gear_ratio,3:1,,Design specification,IEEE paper Section IV
+Mechanical,Generator_type,Three-phase low-speed PMSG,,Design specification,IEEE paper Section IV
+Mechanical,Generator_dimensions,TBD,mm,Not specified,Select actual manufacturer/model before CAD envelope
+Mechanical,Bearing_model_and_fits,TBD,,Not specified,Requires shaft loads and manufacturer data
+Mechanical,Lower_bearing_bracket,TBD,,Design requirement,Connects all three lower shaft ends; size from loads
+Solar,PV_active_area,1.6,m2,Design specification,IEEE paper Abstract and Section IV
+Solar,PV_nameplate,320,Wp,Calculated/design value,1.6 m2 x 20 percent STC assumption
+Solar,PV_outline,Resolve discrepancy,,Open issue,IEEE Fig. 3 shows 1.9 x 1.04 m while repeated active area is 1.6 m2
+Solar,PV_tilt,Horizontal baseline,,Design assumption,IEEE paper Section V; 15-23 degree tilt only optional variant
+Electrical,DC_bus_nominal,24,V,Design specification,IEEE paper Abstract and Fig. 4
+Electrical,Battery_chemistry,LiFePO4,,Design specification,IEEE paper Section IV
+Electrical,Battery_series_cells,8S,count,Design specification,IEEE paper Section IV
+Electrical,Battery_nominal_voltage,25.6,V,Design specification,IEEE paper Section IV
+Electrical,Battery_capacity,120,Ah,Design specification,IEEE paper Section VI-E
+Electrical,Battery_energy,3.07,kWh,Calculated,25.6 V x 120 Ah
+Electrical,BMS,Integrated,,Design specification,IEEE paper Section IV
+Electrical,Hydro_charge_controller,20,A,Design specification,IEEE Fig. 4
+Electrical,PV_MPPT_controller,20,A,Design specification,IEEE Fig. 4
+Electrical,Dump_load_minimum,400,W,Design specification,IEEE Fig. 4
+Electrical,Inverter,500,W,Optional,IEEE Fig. 4
+Electrical,Rectifiers,3,count,Design specification,One per PMSG; IEEE Fig. 4
+Monitoring,Controller,ESP32,count 1,Design specification,IEEE paper Section IV-E
+Monitoring,INA226_turbine_monitors,3,count,Design specification,IEEE Table V
+Monitoring,INA226_PV_monitor,1,count,Design specification,IEEE Table V
+Monitoring,Current_shunt,2,mOhm,Design specification,IEEE Table V
+Monitoring,RPM_sensor,Hall sensor plus magnet x3,,Design specification,IEEE Table V
+Monitoring,Water_temperature,DS18B20 waterproof,,Design specification,IEEE Table V
+Monitoring,Enclosure_temperature_humidity,SHT31,,Design specification,IEEE Table V
+Monitoring,Platform_IMU,MPU6050,,Design specification,IEEE Table V
+Monitoring,Mooring_load,Load cell plus HX711,,Design specification,IEEE Table V
+Monitoring,Flow_validation_sensor,Removable current meter,,Design specification,IEEE Table V
+Packaging,Battery_cell_dimensions,TBD,mm,Not specified,Use actual selected cell datasheet
+Packaging,PCB_dimensions_and_mounting,TBD,mm,Not specified,Use selected board dimensions or STEP models
+Packaging,Cable_glands_and_wire_gauges,TBD,,Not specified,Electrical design and IP rating required
+Validation,Structural_and_buoyancy_checks,Required,,Not yet validated,No fabrication or river deployment approval implied
