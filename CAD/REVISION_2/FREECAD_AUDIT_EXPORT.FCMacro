@@ -1,0 +1,117 @@
+# PADMA-POWER Revision 2 — audit/export helper
+# Does NOT create, alter, repair or design geometry.
+# Open your own FreeCAD-authored master document before running.
+# Geometry/file checks only; NOT structural, fluid, electrical or fabrication certification.
+
+import os, re, csv, zipfile
+import FreeCAD as App
+import Part, Import, Mesh
+
+doc = App.ActiveDocument
+if doc is None:
+    raise RuntimeError("Open your own PADMA_POWER_MASTER_R2.FCStd document first.")
+
+root = os.path.dirname(os.path.abspath(doc.FileName)) if doc.FileName else os.getcwd()
+out = os.path.join(root, "exports")
+parts_dir = os.path.join(out, "individual_parts")
+os.makedirs(parts_dir, exist_ok=True)
+log_path = os.path.join(out, "FREECAD_AUDIT.txt")
+errors, solids, inventory = [], [], []
+
+def matches(label):
+    return [o for o in doc.Objects if o.Label == label]
+
+def shape_of(obj):
+    try:
+        s = obj.Shape
+        if not s.isNull() and len(s.Solids) > 0:
+            return s
+    except Exception:
+        pass
+    return None
+
+def safe(s):
+    return re.sub(r"[^A-Za-z0-9_.-]+", "_", s).strip("_")[:90] or "Part"
+
+def log(s):
+    print(s)
+    with open(log_path, "a", encoding="utf-8") as f:
+        f.write(str(s) + "\n")
+
+required = [
+    "PONTOON_LEFT", "PONTOON_RIGHT", "LOWER_BEARING_BRACKET",
+    "PV_ARRAY", "BATTERY_PACK", "BMS", "ESP32_CONTROLLER",
+    "ROTOR_01_SHAFT", "ROTOR_02_SHAFT", "ROTOR_03_SHAFT",
+    "GEARBOX_01", "GEARBOX_02", "GEARBOX_03",
+    "PMSG_01", "PMSG_02", "PMSG_03"
+]
+blades = ["ROTOR_%02d_BLADE_%02d" % (r,b) for r in (1,2,3) for b in (1,2,3)]
+
+with open(log_path, "w", encoding="utf-8") as f:
+    f.write("PADMA-POWER Revision 2 audit\nDocument: %s\nFreeCAD: %s\n" % (doc.Name, App.Version()))
+log("Scope: labels, valid B-rep solids and exports only.")
+
+for label in required + blades:
+    found = matches(label)
+    if len(found) != 1:
+        errors.append("%s: expected exactly one object; found %d" % (label, len(found)))
+    elif shape_of(found[0]) is None:
+        errors.append("%s: expected an object containing at least one solid" % label)
+
+for obj in doc.Objects:
+    shape = shape_of(obj)
+    if shape is None:
+        continue
+    try:
+        valid = shape.isValid()
+    except Exception:
+        valid = False
+    if not valid:
+        errors.append("%s: invalid B-rep" % obj.Label)
+        continue
+    solids.append(obj)
+    bb = shape.BoundBox
+    inventory.append([obj.Label, obj.Name, len(shape.Solids),
+                      round(bb.XLength,3), round(bb.YLength,3),
+                      round(bb.ZLength,3), round(shape.Volume,3)])
+
+for e in errors:
+    log("ERROR: " + e)
+if errors or not solids:
+    log("RESULT: FAIL — fix errors before exporting.")
+    raise RuntimeError("Audit failed; see " + log_path)
+
+# Save a native copy without replacing the original document.
+fcstd = os.path.join(out, "PADMA_POWER_MASTER_R2.FCStd")
+doc.saveCopy(fcstd)
+step = os.path.join(out, "PADMA_POWER_MASTER_R2.step")
+stl = os.path.join(out, "PADMA_POWER_MASTER_R2.stl")
+Import.export(solids, step)
+Mesh.export(solids, stl)
+
+for obj in solids:
+    stem = safe(obj.Label)
+    Import.export([obj], os.path.join(parts_dir, stem + ".step"))
+    Mesh.export([obj], os.path.join(parts_dir, stem + ".stl"))
+
+csv_path = os.path.join(out, "GEOMETRY_INVENTORY.csv")
+with open(csv_path, "w", newline="", encoding="utf-8") as f:
+    w = csv.writer(f)
+    w.writerow(["Object_Label","Internal_Name","Solid_Count","BBox_X_mm","BBox_Y_mm","BBox_Z_mm","Volume_mm3"])
+    w.writerows(inventory)
+
+zip_path = os.path.join(out, "PADMA_POWER_REV2_CAD_EXPORTS.zip")
+with zipfile.ZipFile(zip_path, "w", zipfile.ZIP_DEFLATED) as z:
+    for p in [fcstd, step, stl, csv_path, log_path]:
+        z.write(p, os.path.basename(p))
+    for folder, _, names in os.walk(parts_dir):
+        for name in names:
+            p = os.path.join(folder, name)
+            z.write(p, os.path.relpath(p, out))
+
+log("Solid-bearing objects exported: %d" % len(solids))
+log("Nine distinct blade labels present.")
+log("RESULT: PASS — naming and B-rep checks passed.")
+log("Exports: " + out)
+log("Reminder: this does not prove dimensions, fit, load capacity, buoyancy, safety or fabrication readiness.")
+App.Console.PrintMessage("\nPADMA-POWER audit/export finished. Review " + log_path + "\n")

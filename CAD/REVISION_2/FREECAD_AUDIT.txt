@@ -1,0 +1,21 @@
+PADMA-POWER R2  FREECAD AUDIT  (PRELIMINARY - NOT FOR FABRICATION)
+FreeCAD 26.3
+
+Rotors: 3   Blades: 9
+Solids valid: True   Components: 232
+Estimated mass: 314.6 kg (purchased-part masses are guesses)
+Draft: 174 mm of 400   Reserve displacement: 439 kg (fresh water)
+CG height above pontoon axis: 207 mm   CG x,y: 15, 1 mm
+Initial transverse GM: 7.36 m (small-angle; no current, wind or mooring forces)
+Rotor top below waterline: 160 mm   Rotor bottom depth: 760 mm
+Minimum river depth needed (lowest part): 867 mm plus bed clearance
+Rotor-to-pontoon lateral gap: 50 mm (to pitch circle)   Rotor-to-rotor gap: 300 mm
+
+Shaft screening (span 1144 mm, pinned ends, Cd=1.0, no dynamics/debris/fatigue):
+flow m/s | drag N | bending MPa | deflection mm | kinetic W/rotor | W at ASSUMED Cp 0.25 | rpm at ASSUMED TSR 2
+  1.0 | 90 | 28 | 1.5 | 90 | 22 | 127
+  1.5 | 202 | 63 | 3.4 | 304 | 76 | 191
+  2.5 | 562 | 175 | 9.5 | 1406 | 352 | 318
+  3.5 | 1102 | 342 | 18.5 | 3859 | 965 | 446
+
+Interference pairs > 1 mm3: 0
