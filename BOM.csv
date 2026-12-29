@@ -15,7 +15,7 @@ item,description,qty,material,status,est_total_kg,unit_price_bdt,line_total_bdt,
 14,DECK_PANEL,4,AL6061,ASM 3 mm plate,32.61,NOT LISTED,NOT PRICED,https://store.roboticsbd.com/,https://store.roboticsbd.com/,No verified matching RoboticsBD listing; request supplier/fabrication quotation.
 15,DEFLECTOR_WELDMENT,1,AL6061,"CONCEPT; mass assumes hollow tube, modelled solid",4.92,NOT LISTED,NOT PRICED,https://store.roboticsbd.com/,https://store.roboticsbd.com/,No verified matching RoboticsBD listing; request supplier/fabrication quotation.
 16,DRIVE_BRACKET,3,AL6061,PRELIMINARY,2.72,NOT LISTED,NOT PRICED,https://store.roboticsbd.com/,https://store.roboticsbd.com/,No verified matching RoboticsBD listing; request supplier/fabrication quotation.
-17,DS18B20_PROBE,1,PURCHASED,PLACEHOLDER water probe,0.05,199,199,https://store.roboticsbd.com/best-sales?page=9,https://store.roboticsbd.com/best-sales?page=9,Waterproof DS18B20 Compatible Digital Temperature Sensor — listed price BDT 199 each; checked 2026-12-29.
+17,DS18B20_PROBE,1,PURCHASED,PLACEHOLDER water probe,0.05,199,199,https://store.roboticsbd.com/robotics-parts/414-waterproof-ds18b20-compatible-digital-temperature-sensor-robotics-bangladesh.html,https://store.roboticsbd.com/best-sales?page=9,Waterproof DS18B20 Compatible Digital Temperature Sensor (RBD-0414) — listed price BDT 199 each; checked 2026-12-29.
 18,DUMP_LOAD,1,PURCHASED,PLACEHOLDER; outside box for cooling; rating TBD,1.5,NOT LISTED,NOT PRICED,https://store.roboticsbd.com/,https://store.roboticsbd.com/,No verified matching RoboticsBD listing; request supplier/fabrication quotation.
 19,ESP32_HEADER,2,PURCHASED,"PLACEHOLDER envelope, no part selected",0.01,NOT LISTED,NOT PRICED,https://store.roboticsbd.com/,https://store.roboticsbd.com/,No verified matching RoboticsBD listing; request supplier/fabrication quotation.
 20,ESP32_MODULE,1,PURCHASED,"PLACEHOLDER envelope, no part selected",0.01,620,620,https://store.roboticsbd.com/development-boards/2266-esp32-dev-board-ch340-usb-c-robotics-bangladesh.html,https://store.roboticsbd.com/development-boards/2266-esp32-dev-board-ch340-usb-c-robotics-bangladesh.html,ESP32 Dev Board CH340 USB-C — listed price BDT 620 each; checked 2026-12-29.
@@ -72,3 +72,9 @@ item,description,qty,material,status,est_total_kg,unit_price_bdt,line_total_bdt,
 71,UPPER_CARRIER_PLATE,3,AL6061,PRELIMINARY,1.52,NOT LISTED,NOT PRICED,https://store.roboticsbd.com/,https://store.roboticsbd.com/,No verified matching RoboticsBD listing; request supplier/fabrication quotation.
 72,UPPER_HOUSING,3,AL6061,PLACEHOLDER housing,1.72,NOT LISTED,NOT PRICED,https://store.roboticsbd.com/,https://store.roboticsbd.com/,No verified matching RoboticsBD listing; request supplier/fabrication quotation.
 73,UPPER_RETAINING_RING,6,SS316,ASM; groove not modelled,0.04,NOT LISTED,NOT PRICED,https://store.roboticsbd.com/,https://store.roboticsbd.com/,No verified matching RoboticsBD listing; request supplier/fabrication quotation.
+
+# PRICING SUMMARY — 2026-12-29
+# Confirmed RoboticsBD-matched line items subtotal: BDT 13,852 (not the full project cost).
+# 62 of 73 BOM entries remain unpriced because no exact RoboticsBD listing or verified material/fabrication quote was found.
+# Prices are web-listed snapshot values, not supplier quotations; verify stock, shipping, compatibility and final checkout price.
+# The MPPT module is a candidate DC-DC regulator with MPPT features; verify suitability for the selected PV panel and battery-free architecture before purchase.
