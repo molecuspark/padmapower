@@ -46,7 +46,7 @@ item,description,qty,material,status,est_total_kg
 45,MOORING_LUG,4,SS316,CONCEPT: line loads unknown,1.78
 46,MOUNTING_PLATE,1,AL6061,PRELIMINARY,2.55
 47,MPU,1,PURCHASED,"PLACEHOLDER envelope, no part selected",0.01
-48,PMSG,3,PURCHASED,PLACEHOLDER: generator not selected,24.0
+48,PMSG,3,PURCHASED,"SELECTED CANDIDATE: A2212 1400KV brushless outrunner; quantity, mounting, rectification and output validation pending",24.0
 49,PONTOON_LEFT_HULL,1,HDPE,SPEC dia/length; ASM wall and flat ends,29.84
 50,PONTOON_RIGHT_HULL,1,HDPE,SPEC dia/length; ASM wall and flat ends,29.84
 51,PONTOON_SADDLE,12,AL6061,CONCEPT: strap/fixing to pontoon not designed,14.96
