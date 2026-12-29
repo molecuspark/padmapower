@@ -1,74 +1,74 @@
-item,description,qty,material,status,est_total_kg,unit_price_bdt,line_total_bdt,supplier_search_bd
-1,BATTERY_BOX,1,PVC,OUT OF CURRENT SCOPE — legacy battery placeholder; current concept excludes storage,5.26,QUOTE REQUIRED,QUOTE REQUIRED,https://www.daraz.com.bd/catalog/?q=BATTERY%20BOX
-2,BATTERY_ISOLATOR,1,PURCHASED,OUT OF CURRENT SCOPE — legacy battery placeholder; current concept excludes storage,0.4,QUOTE REQUIRED,QUOTE REQUIRED,https://www.daraz.com.bd/catalog/?q=BATTERY%20ISOLATOR
-3,BATTERY_LID,1,PVC,OUT OF CURRENT SCOPE — legacy battery placeholder; current concept excludes storage,2.56,QUOTE REQUIRED,QUOTE REQUIRED,https://www.daraz.com.bd/catalog/?q=BATTERY%20LID
-4,BATTERY_MOUNT,2,AL6061,OUT OF CURRENT SCOPE — legacy battery placeholder; current concept excludes storage,1.19,QUOTE REQUIRED,QUOTE REQUIRED,https://www.daraz.com.bd/catalog/?q=BATTERY%20MOUNT
-5,BMS,1,PURCHASED,OUT OF CURRENT SCOPE — legacy battery placeholder; current concept excludes storage,0.6,QUOTE REQUIRED,QUOTE REQUIRED,https://www.daraz.com.bd/catalog/?q=BMS
-6,CABLE_DC_BATTERY,1,PVC,OUT OF CURRENT SCOPE — legacy battery placeholder; current concept excludes storage,1.0,QUOTE REQUIRED,QUOTE REQUIRED,https://www.daraz.com.bd/catalog/?q=CABLE%20DC%20BATTERY
-7,CABLE_PMSG,3,PVC,CONCEPT route,1.2,QUOTE REQUIRED,QUOTE REQUIRED,https://www.daraz.com.bd/catalog/?q=CABLE%20PMSG
-8,CABLE_PV,1,PVC,CONCEPT route,0.3,QUOTE REQUIRED,QUOTE REQUIRED,https://www.daraz.com.bd/catalog/?q=CABLE%20PV
-9,CELL_PLACEHOLDER,8,PURCHASED,OUT OF CURRENT SCOPE — legacy battery placeholder; current concept excludes storage,19.2,QUOTE REQUIRED,QUOTE REQUIRED,https://www.daraz.com.bd/catalog/?q=CELL%20PLACEHOLDER
-10,COUPLING_IN,3,AL6061,PLACEHOLDER coupling,0.68,QUOTE REQUIRED,QUOTE REQUIRED,https://www.daraz.com.bd/catalog/?q=COUPLING%20IN
-11,COUPLING_OUT,3,AL6061,PLACEHOLDER coupling,0.49,QUOTE REQUIRED,QUOTE REQUIRED,https://www.daraz.com.bd/catalog/?q=COUPLING%20OUT
-12,CROSS_BEAM,6,AL6061,PRELIMINARY,14.1,QUOTE REQUIRED,QUOTE REQUIRED,https://www.daraz.com.bd/catalog/?q=CROSS%20BEAM
-13,DC_BLOCK,1,PURCHASED,"PLACEHOLDER envelope, no part selected",0.4,QUOTE REQUIRED,QUOTE REQUIRED,https://www.daraz.com.bd/catalog/?q=DC%20BLOCK
-14,DECK_PANEL,4,AL6061,ASM 3 mm plate,32.61,QUOTE REQUIRED,QUOTE REQUIRED,https://www.daraz.com.bd/catalog/?q=DECK%20PANEL
-15,DEFLECTOR_WELDMENT,1,AL6061,"CONCEPT; mass assumes hollow tube, modelled solid",4.92,QUOTE REQUIRED,QUOTE REQUIRED,https://www.daraz.com.bd/catalog/?q=DEFLECTOR%20WELDMENT
-16,DRIVE_BRACKET,3,AL6061,PRELIMINARY,2.72,QUOTE REQUIRED,QUOTE REQUIRED,https://www.daraz.com.bd/catalog/?q=DRIVE%20BRACKET
-17,DS18B20_PROBE,1,PURCHASED,PLACEHOLDER water probe,0.05,QUOTE REQUIRED,QUOTE REQUIRED,https://www.daraz.com.bd/catalog/?q=DS18B20%20PROBE
-18,DUMP_LOAD,1,PURCHASED,PLACEHOLDER; outside box for cooling; rating TBD,1.5,QUOTE REQUIRED,QUOTE REQUIRED,https://www.daraz.com.bd/catalog/?q=DUMP%20LOAD
-19,ESP32_HEADER,2,PURCHASED,"PLACEHOLDER envelope, no part selected",0.01,QUOTE REQUIRED,QUOTE REQUIRED,https://www.daraz.com.bd/catalog/?q=ESP32%20HEADER
-20,ESP32_MODULE,1,PURCHASED,"PLACEHOLDER envelope, no part selected",0.01,QUOTE REQUIRED,QUOTE REQUIRED,https://www.daraz.com.bd/catalog/?q=ESP32%20MODULE
-21,ESP32_PCB,1,PVC,"Generic dev board, verify",0.01,QUOTE REQUIRED,QUOTE REQUIRED,https://www.daraz.com.bd/catalog/?q=ESP32%20PCB
-22,ESP32_STANDOFF,4,PVC,PRELIMINARY,0.0,QUOTE REQUIRED,QUOTE REQUIRED,https://www.daraz.com.bd/catalog/?q=ESP32%20STANDOFF
-23,ESP32_USB,1,PURCHASED,"PLACEHOLDER envelope, no part selected",0.0,QUOTE REQUIRED,QUOTE REQUIRED,https://www.daraz.com.bd/catalog/?q=ESP32%20USB
-24,GEARBOX,3,PURCHASED,PLACEHOLDER: need and ratio NOT decided,12.0,QUOTE REQUIRED,QUOTE REQUIRED,https://www.daraz.com.bd/catalog/?q=GEARBOX
-25,GEARBOX_IN_STUB,3,SS316,PRELIMINARY,0.21,QUOTE REQUIRED,QUOTE REQUIRED,https://www.daraz.com.bd/catalog/?q=GEARBOX%20IN%20STUB
-26,GLAND,6,PVC,PRELIMINARY,0.18,QUOTE REQUIRED,QUOTE REQUIRED,https://www.daraz.com.bd/catalog/?q=GLAND
-27,GROUND_BAR,1,PURCHASED,"PLACEHOLDER envelope, no part selected",0.1,QUOTE REQUIRED,QUOTE REQUIRED,https://www.daraz.com.bd/catalog/?q=GROUND%20BAR
-28,GUARD,3,AL6061,CONCEPT coupling guard,0.89,QUOTE REQUIRED,QUOTE REQUIRED,https://www.daraz.com.bd/catalog/?q=GUARD
-29,GUSSET,8,AL6061,PRELIMINARY,0.52,QUOTE REQUIRED,QUOTE REQUIRED,https://www.daraz.com.bd/catalog/?q=GUSSET
-30,HALL,3,PURCHASED,"PLACEHOLDER envelope, no part selected",0.09,QUOTE REQUIRED,QUOTE REQUIRED,https://www.daraz.com.bd/catalog/?q=HALL
-31,HALL_BRACKET,3,AL6061,PRELIMINARY,0.05,QUOTE REQUIRED,QUOTE REQUIRED,https://www.daraz.com.bd/catalog/?q=HALL%20BRACKET
-32,HX,1,PURCHASED,"PLACEHOLDER envelope, no part selected",0.01,QUOTE REQUIRED,QUOTE REQUIRED,https://www.daraz.com.bd/catalog/?q=HX
-33,HYDRO_CONTROLLER,1,PURCHASED,"PLACEHOLDER envelope, no part selected",0.8,QUOTE REQUIRED,QUOTE REQUIRED,https://www.daraz.com.bd/catalog/?q=HYDRO%20CONTROLLER
-34,INA226_PV,1,PURCHASED,"PLACEHOLDER envelope, no part selected",0.01,QUOTE REQUIRED,QUOTE REQUIRED,https://www.daraz.com.bd/catalog/?q=INA226%20PV
-35,INA226_TURB,3,PURCHASED,"PLACEHOLDER envelope, no part selected",0.03,QUOTE REQUIRED,QUOTE REQUIRED,https://www.daraz.com.bd/catalog/?q=INA226%20TURB
-36,LINK,7,AL6061,CONCEPT route only; polarity per wiring diagram,0.04,QUOTE REQUIRED,QUOTE REQUIRED,https://www.daraz.com.bd/catalog/?q=LINK
-37,LOAD_CELL,1,PURCHASED,PLACEHOLDER; must sit in series with mooring line,0.3,QUOTE REQUIRED,QUOTE REQUIRED,https://www.daraz.com.bd/catalog/?q=LOAD%20CELL
-38,LONG_BEAM,2,AL6061,PRELIMINARY,6.95,QUOTE REQUIRED,QUOTE REQUIRED,https://www.daraz.com.bd/catalog/?q=LONG%20BEAM
-39,LOWER_BEARING,3,SS316,PLACEHOLDER envelope; select marine bearing,0.48,QUOTE REQUIRED,QUOTE REQUIRED,https://www.daraz.com.bd/catalog/?q=LOWER%20BEARING
-40,LOWER_CROSSBAR,1,SS316,ASM section,4.97,QUOTE REQUIRED,QUOTE REQUIRED,https://www.daraz.com.bd/catalog/?q=LOWER%20CROSSBAR
-41,LOWER_HOUSING,3,PVC,PLACEHOLDER: water-lubricated type TBD,0.89,QUOTE REQUIRED,QUOTE REQUIRED,https://www.daraz.com.bd/catalog/?q=LOWER%20HOUSING
-42,LOWER_RETAINING_RING,6,SS316,ASM; groove not modelled,0.04,QUOTE REQUIRED,QUOTE REQUIRED,https://www.daraz.com.bd/catalog/?q=LOWER%20RETAINING%20RING
-43,MAGNET,3,SS316,magnet on coupling,0.0,QUOTE REQUIRED,QUOTE REQUIRED,https://www.daraz.com.bd/catalog/?q=MAGNET
-44,MAIN_FUSE,1,PURCHASED,"PLACEHOLDER envelope, no part selected",0.3,QUOTE REQUIRED,QUOTE REQUIRED,https://www.daraz.com.bd/catalog/?q=MAIN%20FUSE
-45,MOORING_LUG,4,SS316,CONCEPT: line loads unknown,1.78,QUOTE REQUIRED,QUOTE REQUIRED,https://www.daraz.com.bd/catalog/?q=MOORING%20LUG
-46,MOUNTING_PLATE,1,AL6061,PRELIMINARY,2.55,QUOTE REQUIRED,QUOTE REQUIRED,https://www.daraz.com.bd/catalog/?q=MOUNTING%20PLATE
-47,MPU,1,PURCHASED,"PLACEHOLDER envelope, no part selected",0.01,QUOTE REQUIRED,QUOTE REQUIRED,https://www.daraz.com.bd/catalog/?q=MPU
-48,PMSG,3,PURCHASED,"SELECTED CANDIDATE: A2212 1400KV brushless outrunner; quantity, mounting, rectification and output validation pending",24.0,QUOTE REQUIRED,QUOTE REQUIRED,https://www.daraz.com.bd/catalog/?q=PMSG
-49,PONTOON_LEFT_HULL,1,HDPE,SPEC dia/length; ASM wall and flat ends,29.84,QUOTE REQUIRED,QUOTE REQUIRED,https://www.daraz.com.bd/catalog/?q=PONTOON%20LEFT%20HULL
-50,PONTOON_RIGHT_HULL,1,HDPE,SPEC dia/length; ASM wall and flat ends,29.84,QUOTE REQUIRED,QUOTE REQUIRED,https://www.daraz.com.bd/catalog/?q=PONTOON%20RIGHT%20HULL
-51,PONTOON_SADDLE,12,AL6061,CONCEPT: strap/fixing to pontoon not designed,14.96,QUOTE REQUIRED,QUOTE REQUIRED,https://www.daraz.com.bd/catalog/?q=PONTOON%20SADDLE
-52,PROTECTION_ENCLOSURE,1,PVC,PLACEHOLDER; ingress rating TBD,5.36,QUOTE REQUIRED,QUOTE REQUIRED,https://www.daraz.com.bd/catalog/?q=PROTECTION%20ENCLOSURE
-53,PROTECTION_LID,1,PVC,PLACEHOLDER,2.94,QUOTE REQUIRED,QUOTE REQUIRED,https://www.daraz.com.bd/catalog/?q=PROTECTION%20LID
-54,PV_CLAMP,4,AL6061,PRELIMINARY,0.27,QUOTE REQUIRED,QUOTE REQUIRED,https://www.daraz.com.bd/catalog/?q=PV%20CLAMP
-55,PV_MPPT,1,PURCHASED,"PLACEHOLDER envelope, no part selected",0.8,QUOTE REQUIRED,QUOTE REQUIRED,https://www.daraz.com.bd/catalog/?q=PV%20MPPT
-56,PV_PANEL_320WP,1,PURCHASED,PLACEHOLDER outline 1900x1040; datasheet not selected,22.0,QUOTE REQUIRED,QUOTE REQUIRED,https://www.daraz.com.bd/catalog/?q=PV%20PANEL%20320WP
-57,PV_POST,4,AL6061,PRELIMINARY,3.64,QUOTE REQUIRED,QUOTE REQUIRED,https://www.daraz.com.bd/catalog/?q=PV%20POST
-58,PV_RAIL,2,AL6061,PRELIMINARY,4.65,QUOTE REQUIRED,QUOTE REQUIRED,https://www.daraz.com.bd/catalog/?q=PV%20RAIL
-59,RECTIFIER,3,PURCHASED,"PLACEHOLDER envelope, no part selected",0.9,QUOTE REQUIRED,QUOTE REQUIRED,https://www.daraz.com.bd/catalog/?q=RECTIFIER
-60,ROTOR_BLADE,9,BLADE_TBD_1200,PRELIMINARY: NACA 0018 helical; blade material not specified,1.98,QUOTE REQUIRED,QUOTE REQUIRED,https://www.daraz.com.bd/catalog/?q=ROTOR%20BLADE
-61,ROTOR_HUB_BOTTOM,3,AL6061,ASM material; isolate from 316 shaft,1.26,QUOTE REQUIRED,QUOTE REQUIRED,https://www.daraz.com.bd/catalog/?q=ROTOR%20HUB%20BOTTOM
-62,ROTOR_HUB_TOP,3,AL6061,ASM material; isolate from 316 shaft,1.26,QUOTE REQUIRED,QUOTE REQUIRED,https://www.daraz.com.bd/catalog/?q=ROTOR%20HUB%20TOP
-63,ROTOR_SCREW_M,18,SS316,ASM size,0.11,QUOTE REQUIRED,QUOTE REQUIRED,https://www.daraz.com.bd/catalog/?q=ROTOR%20SCREW%20M
-64,ROTOR_SHAFT,3,SS316,SPEC 20 mm AISI 316; length from ASM layout,9.25,QUOTE REQUIRED,QUOTE REQUIRED,https://www.daraz.com.bd/catalog/?q=ROTOR%20SHAFT
-65,SHT,1,PURCHASED,"PLACEHOLDER envelope, no part selected",0.03,QUOTE REQUIRED,QUOTE REQUIRED,https://www.daraz.com.bd/catalog/?q=SHT
-66,STRUT,4,SS316,CONCEPT: strut/bending check needed,27.99,QUOTE REQUIRED,QUOTE REQUIRED,https://www.daraz.com.bd/catalog/?q=STRUT
-67,STRUT_TIE,4,SS316,PRELIMINARY,2.56,QUOTE REQUIRED,QUOTE REQUIRED,https://www.daraz.com.bd/catalog/?q=STRUT%20TIE
-68,TERMINAL,16,AL6061,PLACEHOLDER,0.08,QUOTE REQUIRED,QUOTE REQUIRED,https://www.daraz.com.bd/catalog/?q=TERMINAL
-69,TURBINE_BEAM,2,AL6061,PRELIMINARY,4.7,QUOTE REQUIRED,QUOTE REQUIRED,https://www.daraz.com.bd/catalog/?q=TURBINE%20BEAM
-70,UPPER_BEARING,3,SS316,PLACEHOLDER envelope; select marine bearing,0.48,QUOTE REQUIRED,QUOTE REQUIRED,https://www.daraz.com.bd/catalog/?q=UPPER%20BEARING
-71,UPPER_CARRIER_PLATE,3,AL6061,PRELIMINARY,1.52,QUOTE REQUIRED,QUOTE REQUIRED,https://www.daraz.com.bd/catalog/?q=UPPER%20CARRIER%20PLATE
-72,UPPER_HOUSING,3,AL6061,PLACEHOLDER housing,1.72,QUOTE REQUIRED,QUOTE REQUIRED,https://www.daraz.com.bd/catalog/?q=UPPER%20HOUSING
-73,UPPER_RETAINING_RING,6,SS316,ASM; groove not modelled,0.04,QUOTE REQUIRED,QUOTE REQUIRED,https://www.daraz.com.bd/catalog/?q=UPPER%20RETAINING%20RING
+item,description,qty,material,status,est_total_kg,unit_price_bdt,line_total_bdt,supplier_search_bd,price_source,pricing_basis
+1,BATTERY_BOX,1,PVC,OUT OF CURRENT SCOPE — legacy battery placeholder; current concept excludes storage,5.26,N/A,N/A,,,Legacy battery item excluded from current no-battery concept.
+2,BATTERY_ISOLATOR,1,PURCHASED,OUT OF CURRENT SCOPE — legacy battery placeholder; current concept excludes storage,0.4,N/A,N/A,,,Legacy battery item excluded from current no-battery concept.
+3,BATTERY_LID,1,PVC,OUT OF CURRENT SCOPE — legacy battery placeholder; current concept excludes storage,2.56,N/A,N/A,,,Legacy battery item excluded from current no-battery concept.
+4,BATTERY_MOUNT,2,AL6061,OUT OF CURRENT SCOPE — legacy battery placeholder; current concept excludes storage,1.19,N/A,N/A,,,Legacy battery item excluded from current no-battery concept.
+5,BMS,1,PURCHASED,OUT OF CURRENT SCOPE — legacy battery placeholder; current concept excludes storage,0.6,N/A,N/A,,,Legacy battery item excluded from current no-battery concept.
+6,CABLE_DC_BATTERY,1,PVC,OUT OF CURRENT SCOPE — legacy battery placeholder; current concept excludes storage,1.0,N/A,N/A,,,Legacy battery item excluded from current no-battery concept.
+7,CABLE_PMSG,3,PVC,CONCEPT route,1.2,NOT LISTED,NOT PRICED,https://store.roboticsbd.com/,https://store.roboticsbd.com/,No verified matching RoboticsBD listing; request supplier/fabrication quotation.
+8,CABLE_PV,1,PVC,CONCEPT route,0.3,NOT LISTED,NOT PRICED,https://store.roboticsbd.com/,https://store.roboticsbd.com/,No verified matching RoboticsBD listing; request supplier/fabrication quotation.
+9,CELL_PLACEHOLDER,8,PURCHASED,OUT OF CURRENT SCOPE — legacy battery placeholder; current concept excludes storage,19.2,N/A,N/A,,,Legacy battery item excluded from current no-battery concept.
+10,COUPLING_IN,3,AL6061,PLACEHOLDER coupling,0.68,NOT LISTED,NOT PRICED,https://store.roboticsbd.com/,https://store.roboticsbd.com/,No verified matching RoboticsBD listing; request supplier/fabrication quotation.
+11,COUPLING_OUT,3,AL6061,PLACEHOLDER coupling,0.49,NOT LISTED,NOT PRICED,https://store.roboticsbd.com/,https://store.roboticsbd.com/,No verified matching RoboticsBD listing; request supplier/fabrication quotation.
+12,CROSS_BEAM,6,AL6061,PRELIMINARY,14.1,NOT LISTED,NOT PRICED,https://store.roboticsbd.com/,https://store.roboticsbd.com/,No verified matching RoboticsBD listing; request supplier/fabrication quotation.
+13,DC_BLOCK,1,PURCHASED,"PLACEHOLDER envelope, no part selected",0.4,NOT LISTED,NOT PRICED,https://store.roboticsbd.com/,https://store.roboticsbd.com/,No verified matching RoboticsBD listing; request supplier/fabrication quotation.
+14,DECK_PANEL,4,AL6061,ASM 3 mm plate,32.61,NOT LISTED,NOT PRICED,https://store.roboticsbd.com/,https://store.roboticsbd.com/,No verified matching RoboticsBD listing; request supplier/fabrication quotation.
+15,DEFLECTOR_WELDMENT,1,AL6061,"CONCEPT; mass assumes hollow tube, modelled solid",4.92,NOT LISTED,NOT PRICED,https://store.roboticsbd.com/,https://store.roboticsbd.com/,No verified matching RoboticsBD listing; request supplier/fabrication quotation.
+16,DRIVE_BRACKET,3,AL6061,PRELIMINARY,2.72,NOT LISTED,NOT PRICED,https://store.roboticsbd.com/,https://store.roboticsbd.com/,No verified matching RoboticsBD listing; request supplier/fabrication quotation.
+17,DS18B20_PROBE,1,PURCHASED,PLACEHOLDER water probe,0.05,199,199,https://store.roboticsbd.com/best-sales?page=9,https://store.roboticsbd.com/best-sales?page=9,Waterproof DS18B20 Compatible Digital Temperature Sensor — listed price BDT 199 each; checked 2026-12-29.
+18,DUMP_LOAD,1,PURCHASED,PLACEHOLDER; outside box for cooling; rating TBD,1.5,NOT LISTED,NOT PRICED,https://store.roboticsbd.com/,https://store.roboticsbd.com/,No verified matching RoboticsBD listing; request supplier/fabrication quotation.
+19,ESP32_HEADER,2,PURCHASED,"PLACEHOLDER envelope, no part selected",0.01,NOT LISTED,NOT PRICED,https://store.roboticsbd.com/,https://store.roboticsbd.com/,No verified matching RoboticsBD listing; request supplier/fabrication quotation.
+20,ESP32_MODULE,1,PURCHASED,"PLACEHOLDER envelope, no part selected",0.01,620,620,https://store.roboticsbd.com/development-boards/2266-esp32-dev-board-ch340-usb-c-robotics-bangladesh.html,https://store.roboticsbd.com/development-boards/2266-esp32-dev-board-ch340-usb-c-robotics-bangladesh.html,ESP32 Dev Board CH340 USB-C — listed price BDT 620 each; checked 2026-12-29.
+21,ESP32_PCB,1,PVC,"Generic dev board, verify",0.01,0,0,https://store.roboticsbd.com/development-boards/2266-esp32-dev-board-ch340-usb-c-robotics-bangladesh.html,https://store.roboticsbd.com/development-boards/2266-esp32-dev-board-ch340-usb-c-robotics-bangladesh.html,Included with ESP32_MODULE; not a second board — listed price BDT 0 each; checked 2026-12-29.
+22,ESP32_STANDOFF,4,PVC,PRELIMINARY,0.0,NOT LISTED,NOT PRICED,https://store.roboticsbd.com/,https://store.roboticsbd.com/,No verified matching RoboticsBD listing; request supplier/fabrication quotation.
+23,ESP32_USB,1,PURCHASED,"PLACEHOLDER envelope, no part selected",0.0,NOT LISTED,NOT PRICED,https://store.roboticsbd.com/,https://store.roboticsbd.com/,No verified matching RoboticsBD listing; request supplier/fabrication quotation.
+24,GEARBOX,3,PURCHASED,PLACEHOLDER: need and ratio NOT decided,12.0,NOT LISTED,NOT PRICED,https://store.roboticsbd.com/,https://store.roboticsbd.com/,No verified matching RoboticsBD listing; request supplier/fabrication quotation.
+25,GEARBOX_IN_STUB,3,SS316,PRELIMINARY,0.21,NOT LISTED,NOT PRICED,https://store.roboticsbd.com/,https://store.roboticsbd.com/,No verified matching RoboticsBD listing; request supplier/fabrication quotation.
+26,GLAND,6,PVC,PRELIMINARY,0.18,NOT LISTED,NOT PRICED,https://store.roboticsbd.com/,https://store.roboticsbd.com/,No verified matching RoboticsBD listing; request supplier/fabrication quotation.
+27,GROUND_BAR,1,PURCHASED,"PLACEHOLDER envelope, no part selected",0.1,NOT LISTED,NOT PRICED,https://store.roboticsbd.com/,https://store.roboticsbd.com/,No verified matching RoboticsBD listing; request supplier/fabrication quotation.
+28,GUARD,3,AL6061,CONCEPT coupling guard,0.89,NOT LISTED,NOT PRICED,https://store.roboticsbd.com/,https://store.roboticsbd.com/,No verified matching RoboticsBD listing; request supplier/fabrication quotation.
+29,GUSSET,8,AL6061,PRELIMINARY,0.52,NOT LISTED,NOT PRICED,https://store.roboticsbd.com/,https://store.roboticsbd.com/,No verified matching RoboticsBD listing; request supplier/fabrication quotation.
+30,HALL,3,PURCHASED,"PLACEHOLDER envelope, no part selected",0.09,28,84,https://store.roboticsbd.com/sensors/1192-hall-effect-sensor-6851a3144-robotics-bangladesh.html,https://store.roboticsbd.com/sensors/1192-hall-effect-sensor-6851a3144-robotics-bangladesh.html,Hall Effect Sensor 6851/A3144 — listed price BDT 28 each; checked 2026-12-29.
+31,HALL_BRACKET,3,AL6061,PRELIMINARY,0.05,NOT LISTED,NOT PRICED,https://store.roboticsbd.com/,https://store.roboticsbd.com/,No verified matching RoboticsBD listing; request supplier/fabrication quotation.
+32,HX,1,PURCHASED,"PLACEHOLDER envelope, no part selected",0.01,130,130,https://store.roboticsbd.com/robotics-parts/344-weighing-sensor-24-bit-load-cell-amplifier-hx711-robotics-bangladesh.html,https://store.roboticsbd.com/robotics-parts/344-weighing-sensor-24-bit-load-cell-amplifier-hx711-robotics-bangladesh.html,HX711 24-bit Load Cell Amplifier — listed price BDT 130 each; checked 2026-12-29.
+33,HYDRO_CONTROLLER,1,PURCHASED,"PLACEHOLDER envelope, no part selected",0.8,NOT LISTED,NOT PRICED,https://store.roboticsbd.com/,https://store.roboticsbd.com/,No verified matching RoboticsBD listing; request supplier/fabrication quotation.
+34,INA226_PV,1,PURCHASED,"PLACEHOLDER envelope, no part selected",0.01,370,370,https://store.roboticsbd.com/current/3278-ina226-voltage-current-power-monitoring-module-robotics-bangladesh.html,https://store.roboticsbd.com/current/3278-ina226-voltage-current-power-monitoring-module-robotics-bangladesh.html,INA226 Voltage Current Power Monitoring Module — listed price BDT 370 each; checked 2026-12-29.
+35,INA226_TURB,3,PURCHASED,"PLACEHOLDER envelope, no part selected",0.03,370,1110,https://store.roboticsbd.com/current/3278-ina226-voltage-current-power-monitoring-module-robotics-bangladesh.html,https://store.roboticsbd.com/current/3278-ina226-voltage-current-power-monitoring-module-robotics-bangladesh.html,INA226 Voltage Current Power Monitoring Module — listed price BDT 370 each; checked 2026-12-29.
+36,LINK,7,AL6061,CONCEPT route only; polarity per wiring diagram,0.04,NOT LISTED,NOT PRICED,https://store.roboticsbd.com/,https://store.roboticsbd.com/,No verified matching RoboticsBD listing; request supplier/fabrication quotation.
+37,LOAD_CELL,1,PURCHASED,PLACEHOLDER; must sit in series with mooring line,0.3,949,949,https://store.roboticsbd.com/flex-force-load/4674-digital-load-cell-weight-sensor-with-hx711-adc-module-5kg-for-arduino-robotics-bangladesh.html,https://store.roboticsbd.com/flex-force-load/4674-digital-load-cell-weight-sensor-with-hx711-adc-module-5kg-for-arduino-robotics-bangladesh.html,5KG Load Cell with HX711 module; check suitability for mooring load — listed price BDT 949 each; checked 2026-12-29.
+38,LONG_BEAM,2,AL6061,PRELIMINARY,6.95,NOT LISTED,NOT PRICED,https://store.roboticsbd.com/,https://store.roboticsbd.com/,No verified matching RoboticsBD listing; request supplier/fabrication quotation.
+39,LOWER_BEARING,3,SS316,PLACEHOLDER envelope; select marine bearing,0.48,NOT LISTED,NOT PRICED,https://store.roboticsbd.com/,https://store.roboticsbd.com/,No verified matching RoboticsBD listing; request supplier/fabrication quotation.
+40,LOWER_CROSSBAR,1,SS316,ASM section,4.97,NOT LISTED,NOT PRICED,https://store.roboticsbd.com/,https://store.roboticsbd.com/,No verified matching RoboticsBD listing; request supplier/fabrication quotation.
+41,LOWER_HOUSING,3,PVC,PLACEHOLDER: water-lubricated type TBD,0.89,NOT LISTED,NOT PRICED,https://store.roboticsbd.com/,https://store.roboticsbd.com/,No verified matching RoboticsBD listing; request supplier/fabrication quotation.
+42,LOWER_RETAINING_RING,6,SS316,ASM; groove not modelled,0.04,NOT LISTED,NOT PRICED,https://store.roboticsbd.com/,https://store.roboticsbd.com/,No verified matching RoboticsBD listing; request supplier/fabrication quotation.
+43,MAGNET,3,SS316,magnet on coupling,0.0,NOT LISTED,NOT PRICED,https://store.roboticsbd.com/,https://store.roboticsbd.com/,No verified matching RoboticsBD listing; request supplier/fabrication quotation.
+44,MAIN_FUSE,1,PURCHASED,"PLACEHOLDER envelope, no part selected",0.3,NOT LISTED,NOT PRICED,https://store.roboticsbd.com/,https://store.roboticsbd.com/,No verified matching RoboticsBD listing; request supplier/fabrication quotation.
+45,MOORING_LUG,4,SS316,CONCEPT: line loads unknown,1.78,NOT LISTED,NOT PRICED,https://store.roboticsbd.com/,https://store.roboticsbd.com/,No verified matching RoboticsBD listing; request supplier/fabrication quotation.
+46,MOUNTING_PLATE,1,AL6061,PRELIMINARY,2.55,NOT LISTED,NOT PRICED,https://store.roboticsbd.com/,https://store.roboticsbd.com/,No verified matching RoboticsBD listing; request supplier/fabrication quotation.
+47,MPU,1,PURCHASED,"PLACEHOLDER envelope, no part selected",0.01,890,890,https://store.roboticsbd.com/sensors/382-gy-87-10dof-mpu6050-hmc5883l-bmp180-sensor-module-robotics-bangladesh.html,https://store.roboticsbd.com/sensors/382-gy-87-10dof-mpu6050-hmc5883l-bmp180-sensor-module-robotics-bangladesh.html,GY-87 10DOF module including MPU6050 — listed price BDT 890 each; checked 2026-12-29.
+48,PMSG,3,PURCHASED,"SELECTED CANDIDATE: A2212 1400KV brushless outrunner; quantity, mounting, rectification and output validation pending",24.0,850,2550,https://store.roboticsbd.com/quadcopter/1542-a2212-1400kv-brushless-outrunner-bldc-motor-robotics-bangladesh.html,https://store.roboticsbd.com/quadcopter/1542-a2212-1400kv-brushless-outrunner-bldc-motor-robotics-bangladesh.html,A2212 1400KV Brushless Outrunner BLDC Motor — listed price BDT 850 each; checked 2026-12-29.
+49,PONTOON_LEFT_HULL,1,HDPE,SPEC dia/length; ASM wall and flat ends,29.84,NOT LISTED,NOT PRICED,https://store.roboticsbd.com/,https://store.roboticsbd.com/,No verified matching RoboticsBD listing; request supplier/fabrication quotation.
+50,PONTOON_RIGHT_HULL,1,HDPE,SPEC dia/length; ASM wall and flat ends,29.84,NOT LISTED,NOT PRICED,https://store.roboticsbd.com/,https://store.roboticsbd.com/,No verified matching RoboticsBD listing; request supplier/fabrication quotation.
+51,PONTOON_SADDLE,12,AL6061,CONCEPT: strap/fixing to pontoon not designed,14.96,NOT LISTED,NOT PRICED,https://store.roboticsbd.com/,https://store.roboticsbd.com/,No verified matching RoboticsBD listing; request supplier/fabrication quotation.
+52,PROTECTION_ENCLOSURE,1,PVC,PLACEHOLDER; ingress rating TBD,5.36,NOT LISTED,NOT PRICED,https://store.roboticsbd.com/,https://store.roboticsbd.com/,No verified matching RoboticsBD listing; request supplier/fabrication quotation.
+53,PROTECTION_LID,1,PVC,PLACEHOLDER,2.94,NOT LISTED,NOT PRICED,https://store.roboticsbd.com/,https://store.roboticsbd.com/,No verified matching RoboticsBD listing; request supplier/fabrication quotation.
+54,PV_CLAMP,4,AL6061,PRELIMINARY,0.27,NOT LISTED,NOT PRICED,https://store.roboticsbd.com/,https://store.roboticsbd.com/,No verified matching RoboticsBD listing; request supplier/fabrication quotation.
+55,PV_MPPT,1,PURCHASED,"PLACEHOLDER envelope, no part selected",0.8,6950,6950,https://store.roboticsbd.com/power-module-adapter/4524-250w-automatic-buck-boost-mppt-solar-charge-controller-module-lt8705-dc-dc-constant-voltage-adjustable-power-regulator.html,https://store.roboticsbd.com/power-module-adapter/4524-250w-automatic-buck-boost-mppt-solar-charge-controller-module-lt8705-dc-dc-constant-voltage-adjustable-power-regulator.html,250W LT8705 MPPT module; compatibility must be verified — listed price BDT 6950 each; checked 2026-12-29.
+56,PV_PANEL_320WP,1,PURCHASED,PLACEHOLDER outline 1900x1040; datasheet not selected,22.0,NOT LISTED,NOT PRICED,https://store.roboticsbd.com/,https://store.roboticsbd.com/,No verified matching RoboticsBD listing; request supplier/fabrication quotation.
+57,PV_POST,4,AL6061,PRELIMINARY,3.64,NOT LISTED,NOT PRICED,https://store.roboticsbd.com/,https://store.roboticsbd.com/,No verified matching RoboticsBD listing; request supplier/fabrication quotation.
+58,PV_RAIL,2,AL6061,PRELIMINARY,4.65,NOT LISTED,NOT PRICED,https://store.roboticsbd.com/,https://store.roboticsbd.com/,No verified matching RoboticsBD listing; request supplier/fabrication quotation.
+59,RECTIFIER,3,PURCHASED,"PLACEHOLDER envelope, no part selected",0.9,NOT LISTED,NOT PRICED,https://store.roboticsbd.com/,https://store.roboticsbd.com/,No verified matching RoboticsBD listing; request supplier/fabrication quotation.
+60,ROTOR_BLADE,9,BLADE_TBD_1200,PRELIMINARY: NACA 0018 helical; blade material not specified,1.98,NOT LISTED,NOT PRICED,https://store.roboticsbd.com/,https://store.roboticsbd.com/,No verified matching RoboticsBD listing; request supplier/fabrication quotation.
+61,ROTOR_HUB_BOTTOM,3,AL6061,ASM material; isolate from 316 shaft,1.26,NOT LISTED,NOT PRICED,https://store.roboticsbd.com/,https://store.roboticsbd.com/,No verified matching RoboticsBD listing; request supplier/fabrication quotation.
+62,ROTOR_HUB_TOP,3,AL6061,ASM material; isolate from 316 shaft,1.26,NOT LISTED,NOT PRICED,https://store.roboticsbd.com/,https://store.roboticsbd.com/,No verified matching RoboticsBD listing; request supplier/fabrication quotation.
+63,ROTOR_SCREW_M,18,SS316,ASM size,0.11,NOT LISTED,NOT PRICED,https://store.roboticsbd.com/,https://store.roboticsbd.com/,No verified matching RoboticsBD listing; request supplier/fabrication quotation.
+64,ROTOR_SHAFT,3,SS316,SPEC 20 mm AISI 316; length from ASM layout,9.25,NOT LISTED,NOT PRICED,https://store.roboticsbd.com/,https://store.roboticsbd.com/,No verified matching RoboticsBD listing; request supplier/fabrication quotation.
+65,SHT,1,PURCHASED,"PLACEHOLDER envelope, no part selected",0.03,NOT LISTED,NOT PRICED,https://store.roboticsbd.com/,https://store.roboticsbd.com/,No verified matching RoboticsBD listing; request supplier/fabrication quotation.
+66,STRUT,4,SS316,CONCEPT: strut/bending check needed,27.99,NOT LISTED,NOT PRICED,https://store.roboticsbd.com/,https://store.roboticsbd.com/,No verified matching RoboticsBD listing; request supplier/fabrication quotation.
+67,STRUT_TIE,4,SS316,PRELIMINARY,2.56,NOT LISTED,NOT PRICED,https://store.roboticsbd.com/,https://store.roboticsbd.com/,No verified matching RoboticsBD listing; request supplier/fabrication quotation.
+68,TERMINAL,16,AL6061,PLACEHOLDER,0.08,NOT LISTED,NOT PRICED,https://store.roboticsbd.com/,https://store.roboticsbd.com/,No verified matching RoboticsBD listing; request supplier/fabrication quotation.
+69,TURBINE_BEAM,2,AL6061,PRELIMINARY,4.7,NOT LISTED,NOT PRICED,https://store.roboticsbd.com/,https://store.roboticsbd.com/,No verified matching RoboticsBD listing; request supplier/fabrication quotation.
+70,UPPER_BEARING,3,SS316,PLACEHOLDER envelope; select marine bearing,0.48,NOT LISTED,NOT PRICED,https://store.roboticsbd.com/,https://store.roboticsbd.com/,No verified matching RoboticsBD listing; request supplier/fabrication quotation.
+71,UPPER_CARRIER_PLATE,3,AL6061,PRELIMINARY,1.52,NOT LISTED,NOT PRICED,https://store.roboticsbd.com/,https://store.roboticsbd.com/,No verified matching RoboticsBD listing; request supplier/fabrication quotation.
+72,UPPER_HOUSING,3,AL6061,PLACEHOLDER housing,1.72,NOT LISTED,NOT PRICED,https://store.roboticsbd.com/,https://store.roboticsbd.com/,No verified matching RoboticsBD listing; request supplier/fabrication quotation.
+73,UPPER_RETAINING_RING,6,SS316,ASM; groove not modelled,0.04,NOT LISTED,NOT PRICED,https://store.roboticsbd.com/,https://store.roboticsbd.com/,No verified matching RoboticsBD listing; request supplier/fabrication quotation.
