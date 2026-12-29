@@ -399,3 +399,18 @@ Repository`</a>`{=html}
 ```{=html}
 </p>
 ```
+
+
+---
+
+## Fabrication review files
+
+- **Bill of Materials:** [BOM.csv](BOM.csv) — root-level 73-line component register with Bangladesh supplier-search links. Prices are marked **QUOTE REQUIRED** because final part selections and verified local quotations are not available; no fabricated prices or project total are presented.
+- **Development journal:** [JOURNAL.md](JOURNAL.md) — dated development entry with a repository-hosted project image.
+- **Complete assembly:** [STEP model](02_3D_Models/STEP/PADMA_POWER_Complete_Assembly.step) and [STL mesh](02_3D_Models/STL/PADMA_POWER_Complete_Assembly.stl).
+- **Native editable CAD:** [Source CAD status](02_3D_Models/FreeCAD/SOURCE_CAD_STATUS.md). The actual .FCStd source file is still missing and must be uploaded; STEP is not a substitute.
+- **PCB sources:** [Electronics/PCB status](Electronics/README.md). No custom PCB has been designed or supplied yet.
+
+### Fabrication limitations
+
+This repository is a research and prototype-development package, not a fabrication-approved or river-deployment package. Component prices, supplier selections, electrical ratings and several mechanical specifications remain unverified. The current BOM therefore distinguishes modelled quantities and candidate components from items that still require selection or quotation.
