@@ -1,0 +1,13 @@
+PADMA-POWER 16:1 GEARBOX — PRELIMINARY GEOMETRY CHECK
+
+Source: CHECK_REPORT.txt supplied in PADMA_Gearbox_3D_Print.zip.
+
+Listed meshes: Gear_1_48T, Gear_2_compound_12T_48T, Pinion_motor_12T, Housing_bottom, Housing_top, Pillar_x4, Motor_holder_A2212, Spacer_3mm_x3, Spacer_15mm, Rotor_with_3_blades, Rotor_top_hub, Lower_bearing_holder.
+
+Reported checks:
+- All listed meshes: watertight = True.
+- Gear mesh overlap (stage 1, stage 2) at six sampled angles: (0.0, 0.0) for all six samples.
+- Assembly overlaps greater than 1 mm³: none reported.
+
+LIMITATIONS:
+These are preliminary mesh/geometry checks only. They do not validate gear tooth strength, backlash under load, shaft/bearing loads, fatigue, wear, thermal limits, generator output, electrical protection, hydrodynamic performance, or fabrication tolerances. Do not treat this report as engineering certification or deployment approval.
