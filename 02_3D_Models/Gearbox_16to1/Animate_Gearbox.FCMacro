@@ -1,0 +1,41 @@
+# PADMA gearbox animation. Open Gearbox_16to1_assembly.FCStd first, then run.
+# Run the macro again to stop.
+import FreeCAD as App, FreeCADGui as Gui
+from PySide import QtCore
+
+STEP = 0.5   # rotor degrees per frame (bigger = faster)
+V = App.Vector
+doc = App.ActiveDocument
+
+# (name starts with, axis x position in mm, speed relative to rotor)
+MOVING = [('Gear_1_48T', 0, 1), ('Rotor_with', 0, 1), ('Rotor_top', 0, 1), ('Rod_8mm_rotor', 0, 1),
+          ('Spacer_15mm', 0, 1), ('Gear_2_compound', 37.5, -4), ('Rod_8mm_middle', 37.5, -4),
+          ('Pinion_motor', 75, 16)]
+
+if getattr(Gui, 'padma_timer', None):
+    Gui.padma_timer.stop(); Gui.padma_timer = None
+    for o, p in Gui.padma_start: o.Placement = p
+    App.Console.PrintMessage('Animation stopped\\n')
+else:
+    parts = []
+    for o in doc.Objects:
+        o.ViewObject.Visibility = True
+        if o.Label.startswith(('Housing', 'Motor_holder', 'Motor_A2212', 'Bearing')):
+            o.ViewObject.Transparency = 75
+        if o.Label.startswith(('Gear_1', 'Pinion')): o.ViewObject.ShapeColor = (1.0, 0.55, 0.0)
+        if o.Label.startswith('Gear_2'): o.ViewObject.ShapeColor = (0.1, 0.5, 1.0)
+        for name, x, k in MOVING:
+            if o.Label.startswith(name):
+                parts.append((o, App.Placement(o.Placement), x, k))
+    Gui.padma_start = [(o, p) for o, p, x, k in parts]
+    state = {'a': 0.0}
+    def tick():
+        state['a'] = (state['a'] + STEP) % 360
+        for o, p, x, k in parts:
+            turn = App.Placement(V(0, 0, 0), App.Rotation(V(0, 0, 1), k*state['a']), V(x, 0, 0))
+            o.Placement = turn.multiply(p)
+    Gui.padma_timer = QtCore.QTimer()
+    Gui.padma_timer.timeout.connect(tick)
+    Gui.padma_timer.start(30)
+    Gui.activeDocument().activeView().viewIsometric(); Gui.SendMsgToActiveView('ViewFit')
+    App.Console.PrintMessage('Animating %d parts\\n' % len(parts))
