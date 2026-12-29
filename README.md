@@ -414,3 +414,18 @@ Repository`</a>`{=html}
 ### Fabrication limitations
 
 This repository is a research and prototype-development package, not a fabrication-approved or river-deployment package. Component prices, supplier selections, electrical ratings and several mechanical specifications remain unverified. The current BOM therefore distinguishes modelled quantities and candidate components from items that still require selection or quotation.
+
+
+## Phase 1 — One Small Complete Hybrid Prototype (Budget Target: Under US$500)
+
+The next build is a **single small, bench-/pond-testable hybrid prototype**, not the three-turbine river installation. It combines one helical hydrokinetic rotor and its drivetrain with one compact solar panel, a DC generation/power-conditioning path, ESP32-based monitoring, a low-power demonstration load, and a small flotation/support structure.
+
+- Prototype planning ceiling: **BDT 60,000** (intended to stay below US$500; confirm the current exchange rate and final supplier quotes before purchase).
+- Current itemized planning estimate: **BDT 49,289** including contingency.
+- The 370 DC dynamo motor and 6W solar panel have RoboticsBD listing-price references; all other figures are clearly marked allowances, not verified quotations. Prices and stock can change.
+- No battery is included in this phase. The sources are demonstrated through a protected, regulated low-voltage output and small load; do not connect the sources directly together.
+- The existing 16:1 gearbox concept may be adapted, but its efficiency, torque capacity, speed range and durability are not yet validated.
+- This prototype is for controlled low-voltage testing. It is **not** approved for deployment in the Padma River. Verify buoyancy, stability, waterproofing, electrical protection and mechanical safety before any water test.
+- This phase does not claim a particular wattage or energy yield. Measure rotor RPM, voltage, current and power under repeatable test conditions.
+
+See [BOM_PHASE1_SINGLE_PROTOTYPE.csv](BOM_PHASE1_SINGLE_PROTOTYPE.csv) for the itemized estimate. The full-project BOM remains unchanged.
