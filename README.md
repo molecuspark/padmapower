@@ -429,3 +429,8 @@ The next build is a **single small, bench-/pond-testable hybrid prototype**, not
 - This phase does not claim a particular wattage or energy yield. Measure rotor RPM, voltage, current and power under repeatable test conditions.
 
 See [BOM_PHASE1_SINGLE_PROTOTYPE.csv](BOM_PHASE1_SINGLE_PROTOTYPE.csv) for the itemized estimate. The full-project BOM remains unchanged.
+
+
+## Budget Models
+
+PADMA-POWER has three alternative build scopes: the full main project, one complete small prototype under USD 500, and a balanced tiny demonstration prototype under USD 125. See [BUDGET_MODELS.md](BUDGET_MODELS.md) for the comparison and the three itemized BOM files.
