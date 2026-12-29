@@ -1,0 +1,20 @@
+item,component,qty,unit,estimated_total_bdt,price_status,supplier_or_reference,notes
+1,370 DC dynamo motor/generator,1,pcs,199,RoboticsBD listed price,https://store.roboticsbd.com/motor/2187-4v-12v-370-dc-powerful-dynamo-motor-and-generator-robotics-bangladesh.html,Small DC motor used as a generator candidate; actual output depends on RPM and load and must be measured.
+2,6W solar panel,1,pcs,1990,RoboticsBD listed price,https://store.roboticsbd.com/solar-panel/2855-monocrystalline-solar-panel-5v-1a-robotics-bangladesh.html,Compact PV source for demonstration; verify exact listing/specification before purchase.
+3,ESP32 development board,1,pcs,650,Budget allowance,https://store.roboticsbd.com/?s=ESP32,Select a standard ESP32 board; allowance only.
+4,INA219 voltage/current sensor,1,pcs,350,Budget allowance,https://store.roboticsbd.com/?s=INA219,For basic electrical monitoring; confirm compatibility and availability.
+5,DC-DC buck/boost regulator,1,pcs,450,Budget allowance,https://store.roboticsbd.com/?s=DC-DC+converter,Choose after measuring generator and PV voltage ranges.
+6,Diode isolation and protection parts,1,set,250,Budget allowance,https://store.roboticsbd.com/?s=diode,Use suitable Schottky diodes/fusing to prevent source back-feed; final circuit to be checked.
+7,LED demonstration load and USB output parts,1,set,400,Budget allowance,https://store.roboticsbd.com/?s=LED+module,Small low-power demonstration load; not a household power supply.
+8,Single-rotor 16:1 gearbox printed parts,1,set,6500,Fabrication allowance,https://github.com/molecuspark/padmapower/tree/revision-2/freecad-workflow/02_3D_Models/Gearbox_16to1,Print/material allowance based on existing gearbox concept; verify fit and torque before operation.
+9,Single helical rotor and hub printed parts,1,set,2500,Fabrication allowance,https://github.com/molecuspark/padmapower/tree/revision-2/freecad-workflow/02_3D_Models,Small prototype rotor; geometry is experimental and requires testing.
+10,Shaft, bearings and couplings,1,set,1800,Market allowance,https://store.roboticsbd.com/?s=bearing,Size to be finalized from actual rotor and gearbox loads.
+11,Compact support frame and brackets,1,set,8500,Fabrication allowance,,Small corrosion-resistant frame; excludes full-scale floating platform.
+12,Two small sealed flotation pontoons,1,set,5000,Market allowance,,Small test float only; buoyancy and stability must be checked with actual mass.
+13,Fasteners, clamps and mounting hardware,1,set,1500,Market allowance,,Stainless or corrosion-resistant hardware where practical.
+14,Water-resistant electronics enclosure and glands,1,set,1200,Market allowance,,Splash-resistant enclosure only; not certified for immersion.
+15,Wire, connectors and protective fuse,1,set,1800,Market allowance,,Include strain relief and appropriately rated fuse.
+16,Assembly, drilling and workshop fabrication,1,job,5000,Workshop allowance,,Local workshop allowance; obtain actual quote before purchase.
+17,Extra printing and sealing consumables,1,set,1200,Consumables allowance,,Adhesives, sealant and print finishing.
+18,Transport and delivery allowance,1,lot,2000,Logistics allowance,,Allowance only; depends on supplier and delivery location.
+19,Contingency reserve,1,lot,8000,Contingency,,"Reserve for price changes, reprints and small missing parts; do not treat as a supplier quote."
