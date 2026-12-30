@@ -1,401 +1,137 @@
-# 🌊 PADMA-POWER
+# PADMA-POWER
 
-### River-Based Helical Hydrokinetic Renewable Energy Project
+**River-based hybrid hydrokinetic and solar energy research project**
 
-```{=html}
-<p align="center">
-```
-`<strong>`{=html}Harnessing the River. Powering the
-Future.`</strong>`{=html}
-```{=html}
-</p>
-```
-```{=html}
-<p align="center">
-```
-`<img src="05_Images/PADMA_POWER_Concept_Poster.png" alt="PADMA-POWER project concept poster" width="850">`{=html}
-```{=html}
-</p>
-```
-```{=html}
-<p align="center">
-```
-`<img src="https://img.shields.io/badge/Project-Renewable%20Energy-16A085?style=for-the-badge" alt="Renewable Energy">`{=html}
-`<img src="https://img.shields.io/badge/Technology-Hydrokinetic-2471A3?style=for-the-badge" alt="Hydrokinetic">`{=html}
-`<img src="https://img.shields.io/badge/CAD-3D%20Modeling-8E44AD?style=for-the-badge" alt="3D Modeling">`{=html}
-`<img src="https://img.shields.io/badge/Status-Research%20%26%20Development-E67E22?style=for-the-badge" alt="Research and Development">`{=html}
-`<img src="https://img.shields.io/badge/License-MIT-green?style=for-the-badge" alt="MIT License">`{=html}
-```{=html}
-</p>
-```
+> Harnessing the river. Exploring practical renewable energy.
 
-------------------------------------------------------------------------
+PADMA-POWER is an engineering research project by **Molecuspark, Bangladesh**. It investigates the concept of generating electricity from moving river water using helical vertical-axis turbines, with solar photovoltaic (PV) generation as a supplementary source.
 
-## 1. Overview
+The project is currently in the **research, CAD development and prototype-planning stage**. The designs and calculations are preliminary; measured performance and river-deployment suitability have not yet been demonstrated.
 
-**PADMA-POWER** is a renewable-energy engineering research project
-exploring river-based hydrokinetic electricity generation using helical
-vertical-axis turbines.
+---
 
-Inspired by the water-flow resources of Bangladesh---particularly the
-Padma River---the project investigates how the kinetic energy of
-naturally flowing water could be converted into electrical energy.
+## Project at a glance
 
-Unlike conventional hydropower systems, which commonly rely on a dam or
-a significant water-level difference, hydrokinetic systems aim to
-extract energy directly from moving water.
+- **Hydrokinetic concept:** Helical vertical-axis turbine(s) driven by river current.
+- **Platform concept:** Floating twin-pontoon structure.
+- **Hybrid source:** Hydrokinetic generation plus supplementary solar PV.
+- **Mechanical system:** Rotor, shaft, bearings, drivetrain and generator.
+- **Electronics concept:** Power conditioning and low-voltage monitoring.
+- **Current storage approach:** No battery storage in the current concept.
 
-The proposed concept brings together:
+## How it works
 
--   Helical vertical-axis hydrokinetic turbines.
--   A floating, twin-pontoon platform concept.
--   Mechanical power transmission and electrical generation.
--   Solar photovoltaic (PV) integration as a supplementary energy
-    source.
--   Proposed monitoring and performance analysis.
--   Three-dimensional mechanical modeling and preliminary simulation.
-
-The aim is to investigate the technical feasibility, performance
-characteristics, and potential applications of small-scale river-current
-energy systems in Bangladesh.
-
-## 2. Project Vision and Objectives
-
-**Vision:** To explore a locally relevant renewable-energy concept that
-makes use of Bangladesh's river resources.
-
-The project's objectives are to:
-
--   Study helical hydrokinetic turbine technology.
--   Develop a conceptual floating turbine platform.
--   Analyze the relationship between water velocity and available
-    kinetic power.
--   Create and document three-dimensional mechanical models.
--   Explore a hybrid solar-hydro energy architecture.
--   Identify the technical and environmental challenges of river-based
-    generation.
--   Establish a foundation for future prototype development and
-    experimental validation.
-
-## 3. Proposed System Architecture
-
-PADMA-POWER is organized around the following proposed subsystems:
-
-  -----------------------------------------------------------------------
-  Subsystem                           Description
-  ----------------------------------- -----------------------------------
-  Hydrokinetic turbines               Helical vertical-axis turbine
-                                      assemblies
-
-  Floating platform                   Conceptual twin-pontoon platform
-
-  Mechanical assembly                 Rotor, shaft, bearings, and
-                                      supporting structures
-
-  Electrical generation               Generator-based energy conversion
-
-  Solar PV                            Supplementary renewable electricity
-                                      generation
-
-  Monitoring                          Proposed operational and
-                                      performance monitoring
-
-  Power conditioning                  Electrical conversion and
-                                      regulation
-  -----------------------------------------------------------------------
-
-**Current design direction:** An earlier concept explored three helical
-turbine assemblies mounted on a floating platform. The design remains
-conceptual and is subject to further engineering evaluation.
-
-A battery storage system is outside the scope of the current project.
-
-## 4. Working Principle
-
-The proposed energy-conversion sequence is:
-
-``` text
-Natural River Current
-        |
-        v
-Hydrokinetic Energy
-        |
-        v
-Helical Turbine Rotation
-        |
-        v
-Mechanical Shaft Power
-        |
-        v
-Electrical Generator
-        |
-        v
-Power Conditioning
-        |
-        v
-Usable Electrical Output
+```text
+Moving water ──> Helical rotor ──> Shaft / drivetrain ──> Generator ──┐
+                                                                    ├─> Protected,
+Solar PV ────────────────────────────────────────────────────────────┘   regulated output
+                                                                         and monitoring
 ```
 
-The flowing water transfers part of its kinetic energy to the turbine,
-causing the rotor and connected shaft to rotate. A generator converts
-the resulting mechanical energy into electrical energy.
-Power-conditioning equipment is then used to regulate the electrical
-output for the intended application.
+The river current turns the hydrokinetic rotor. Mechanical rotation drives a generator, while a PV panel provides a second energy source. Power-conditioning and protection components are required before the sources can supply a common low-voltage load. The final electrical architecture remains to be designed and tested.
 
-## 5. Mathematical Foundation
+## Three development and budget models
 
-The theoretical kinetic power available in a moving water stream can be
-expressed as:
+These are **alternative project scopes**, not three systems that must be built at once. All figures are planning estimates in Bangladeshi taka (BDT), not confirmed supplier quotations. USD conversions use an illustrative planning rate of **৳125 = US$1**.
 
-\[ P\_{`\text{available}`{=tex}} = `\frac{1}{2}`{=tex}`\rho `{=tex}A
-v\^3 \]
+| Model | Scope | Planning budget |
+|---|---|---:|
+| **1. Full main project** | Three-rotor floating-platform research concept with mechanical, solar, electrical and monitoring subsystems | See [full BOM](BOM.csv) |
+| **2. Small complete prototype** | One hydro rotor, 16:1 gearbox concept, DC generator, small PV panel, ESP32 monitoring, protected low-voltage output and compact support / flotation | **৳49,289** (about **US$394**) |
+| **3. Tiny balanced prototype** | Miniature rotor and generator, small PV panel, basic monitoring, LED demonstration load and compact test frame / flotation; no gearbox or battery | **৳15,500** (about **US$124**) |
 
-The mechanical power extracted by a turbine can be approximated by:
+Detailed cost files:
+- [Full project bill of materials](BOM.csv)
+- [Model 2 — under US$500 prototype BOM](BOM_PHASE1_SINGLE_PROTOTYPE.csv)
+- [Model 3 — under US$125 tiny prototype BOM](BOM_TINY_UNDER_125.csv)
+- [Budget model explanation and comparison](BUDGET_MODELS.md)
 
-\[ P\_{`\text{mechanical}`{=tex}} = `\frac{1}{2}`{=tex}`\rho `{=tex}A
-v\^3 C_p \]
+**Budget note:** The prototype BOMs combine a small number of supplier listing references with allowances for fabrication, parts and logistics. Allowances are not supplier prices. Confirm current stock, specifications, shipping and quotations before purchasing. The full project estimate is especially preliminary and should not be treated as a procurement quote.
 
-Where:
+## Engineering and CAD work
 
-  ----------------------------------------------------------------------------------
-  Symbol                             Meaning                 Unit
-  ---------------------------------- ----------------------- -----------------------
-  (P\_{`\text{available}`{=tex}})    Kinetic power available W
-                                     in the water stream     
+The repository contains preliminary 3D models and engineering documentation for the conceptual assembly, including turbine, platform and drivetrain work.
 
-  (P\_{`\text{mechanical}`{=tex}})   Mechanical power        W
-                                     extracted by the        
-                                     turbine                 
+- [3D model directory](02_3D_Models/)
+- [STEP assembly](02_3D_Models/STEP/PADMA_POWER_Complete_Assembly.step)
+- [STL assembly mesh](02_3D_Models/STL/PADMA_POWER_Complete_Assembly.stl)
+- [Gearbox design notes](02_3D_Models/Gearbox_16to1/README.md)
+- [Gearbox animation macro](02_3D_Models/Gearbox_16to1/Animate_Gearbox.FCMacro)
+- [Preliminary gearbox geometry report](02_3D_Models/Gearbox_16to1/CHECK_REPORT.txt)
+- [Editable source CAD status](02_3D_Models/FreeCAD/SOURCE_CAD_STATUS.md)
 
-  (`\rho`{=tex})                     Water density           kg/m³
+The 16:1 gearbox is a two-stage compound concept. Its efficiency, load capacity, backlash and durability still require physical validation. STEP and STL files are exchange/mesh formats; they are not a replacement for the native editable FreeCAD source.
 
-  \(A\)                              Reference or swept area m²
-                                     used in the model       
+## Electronics and software status
 
-  \(v\)                              Water velocity          m/s
+The electrical system is still under development. No custom PCB is currently included in the repository. See [electronics and PCB status](Electronics/README.md) for the current documentation.
 
-  (C_p)                              Turbine power           Dimensionless
-                                     coefficient             
-  ----------------------------------------------------------------------------------
+Any prototype should use appropriate source isolation, fusing, voltage regulation, strain relief and splash protection. Do not connect the solar panel and generator directly together without a suitable power-management circuit.
 
-Electrical output also depends on the efficiencies of the mechanical
-transmission, generator, and power-conditioning stages.
+## Research approach
 
-> **Important:** Available kinetic power is not the same as actual
-> turbine output. Real output depends on turbine performance, operating
-> conditions, and conversion losses. Experimental measurements and
-> validated performance coefficients are required to establish actual
-> performance.
+The project investigates:
+1. Hydrokinetic energy available at different water velocities.
+2. Rotor geometry and rotational behaviour.
+3. Mechanical transmission and generator performance.
+4. Solar-hydro integration and electrical conditioning.
+5. Floating-platform stability and structural loads.
+6. Environmental and practical constraints for river applications.
 
-## 6. Preliminary Research Data
+The theoretical kinetic power in a moving water stream is:
 
-The preliminary dataset includes three modelled river-velocity values:
+[
+P_{available}=\frac{1}{2}\rho A v^3
+]
 
-  Parameter               Modelled velocity
-  --------------------- -------------------
-  Modelled Velocity 1            0.5185 m/s
-  Modelled Velocity 2            1.1850 m/s
-  Modelled Velocity 3            0.4974 m/s
+A simplified estimate of mechanical power captured by a turbine is:
 
-**Data note:** These values are modelled inputs. They are not presented
-as verified field measurements from the Padma River.
+[
+P_{mechanical}=\frac{1}{2}\rho A v^3 C_p
+]
 
-The repository includes graphs and supporting data for preliminary
-theoretical analysis. Current and planned areas of investigation
-include:
+where `ρ` is water density, `A` is the reference swept area, `v` is water velocity and `Cₚ` is the turbine power coefficient. Actual electrical output is lower after turbine, drivetrain, generator and power-conditioning losses. No output rating is claimed until it is measured.
 
--   Water velocity and available kinetic power.
--   Turbine rotational behaviour.
--   Mechanical and electrical conversion efficiency.
--   Performance under different flow conditions.
--   The influence of rotor geometry on performance.
+Any velocity values or calculations in the repository should be treated according to their source and assumptions; modelled inputs are not field measurements.
 
-## 7. 3D Design and Engineering Models
+## Development roadmap
 
-Three-dimensional mechanical modeling supports the project's concept
-development and engineering documentation.
+1. Refine the rotor and drivetrain geometry.
+2. Finalize a safe low-voltage electrical architecture.
+3. Build and test the tiny prototype.
+4. Record rotor speed, voltage, current and output power under controlled conditions.
+5. Compare measurements with theoretical estimates.
+6. Improve the design and progress to the under-US$500 prototype.
+7. Complete structural, environmental and site-specific assessments before considering any river installation.
 
-The modeling scope includes:
+## Safety and limitations
 
--   Helical turbine rotor.
--   Floating pontoon structures.
--   Platform deck.
--   Solar-panel mounting concept.
--   Generator assembly concept.
--   Integrated floating-platform arrangement.
+PADMA-POWER is **not a certified product or approved river-deployment system**. The current CAD, budget and calculations are preliminary. Before any water test, verify buoyancy, stability, structural strength, rotating-part guarding, electrical isolation, water ingress protection and safe test conditions. Do not install equipment in the Padma River without appropriate engineering review, permissions and environmental assessment.
 
-The models are intended for visualization, design development, and
-future engineering refinement.
+## Repository guide
 
-> **Design status:** The current models are conceptual. They are not
-> certified manufacturing drawings or approved river-deployment designs.
+| Path | Contents |
+|---|---|
+| `01_Report/` | Research reports and project documentation |
+| `02_3D_Models/` | Mechanical CAD exports and model files |
+| `03_Drawings/` | Engineering drawings |
+| `04_Graphs/` | Graphs and analytical visualizations |
+| `05_Images/` | Project images and renders |
+| `06_Simulation/` | Simulation and calculation files |
+| `07_Data/` | Research datasets |
+| `Electronics/` | Electronics and PCB status |
+| `BOM*.csv` | Budget and bill-of-materials files |
+| `JOURNAL.md` | Development journal |
 
-## 8. Repository Structure
+## Contributing
 
-``` text
-padmapower/
-│
-├── 01_Report/
-│   └── Research reports and project documentation
-│
-├── 02_3D_Models/
-│   ├── STL/
-│   ├── OBJ/
-│   └── SCAD/
-│
-├── 03_Drawings/
-│   └── Engineering diagrams and drawings
-│
-├── 04_Graphs/
-│   └── Performance graphs and analytical visualizations
-│
-├── 05_Images/
-│   └── Project images and 3D renders
-│
-├── 06_Simulation/
-│   └── Preliminary simulation and calculation files
-│
-├── 07_Data/
-│   └── Research datasets and numerical records
-│
-├── docs/
-│   └── Additional documentation
-│
-├── LICENSE
-└── README.md
-```
+Technical feedback, design suggestions and research collaboration are welcome. Please open an issue to discuss substantial changes, or submit a pull request with a clear description and supporting calculations, references or test results.
 
-## 9. Development Roadmap
+## License
 
-  ------------------------------------------------------------------------
-                         Phase Development area      Objective
-  ---------------------------- --------------------- ---------------------
-                            01 Research and          Establish the
-                               literature review     scientific foundation
+This repository is distributed under the MIT License. See [LICENSE](LICENSE) for details.
 
-                            02 Mathematical modeling Analyze hydrokinetic
-                                                     energy potential
+---
 
-                            03 CAD development       Develop mechanical
-                                                     design concepts
-
-                            04 Simulation            Investigate design
-                                                     behaviour and
-                                                     performance
-
-                            05 Prototype development Build a controlled
-                                                     experimental
-                                                     prototype
-
-                            06 Experimental testing  Compare measured
-                                                     results with
-                                                     theoretical
-                                                     predictions
-
-                            07 Optimization          Identify
-                                                     opportunities to
-                                                     improve turbine
-                                                     performance
-
-                            08 Feasibility           Evaluate potential
-                               assessment            applications and
-                                                     deployment
-                                                     constraints
-  ------------------------------------------------------------------------
-
-## 10. Environmental and Sustainability Considerations
-
-PADMA-POWER explores a renewable-energy approach based on the kinetic
-energy of naturally flowing water.
-
-The project has conceptual links to the following United Nations
-Sustainable Development Goals:
-
--   **SDG 7 -- Affordable and Clean Energy**
--   **SDG 9 -- Industry, Innovation and Infrastructure**
--   **SDG 13 -- Climate Action**
-
-Any future river installation would need careful assessment of potential
-interactions with aquatic ecosystems, sediment transport, floating
-debris, river navigation, and river structures. Environmental
-performance and benefits must be established through appropriate
-research and testing rather than assumed.
-
-## 11. Current Research Limitations
-
-PADMA-POWER remains a research and development concept. Important
-parameters still require investigation and validation, including:
-
--   Final turbine geometry and blade profile.
--   Rotor dimensions and material selection.
--   Reliable site-specific river-current measurements.
--   Generator specifications and measured performance.
--   Floating-platform stability.
--   Mooring and structural requirements.
--   Experimentally measured electrical power output.
--   Long-term environmental compatibility.
-
-No theoretical or preliminary model result should be interpreted as
-experimentally demonstrated performance.
-
-## 12. Future Development
-
-The next stages are intended to move the project from conceptual design
-toward a scientifically evaluated engineering prototype.
-
-Key priorities include:
-
-1.  Refining the helical turbine geometry.
-2.  Conducting detailed mechanical and structural analysis.
-3.  Investigating fluid behaviour through computational fluid dynamics
-    (CFD).
-4.  Integrating a generator and characterizing its electrical output.
-5.  Carrying out controlled experimental testing.
-6.  Comparing experimental results with theoretical predictions.
-7.  Evaluating performance, reliability, and environmental constraints.
-8.  Preparing technical documentation and research publications.
-
-## 13. Contributing
-
-PADMA-POWER is maintained as a collaborative engineering research
-project. Technical discussions, design suggestions, documentation
-improvements, and research collaboration are welcome.
-
-To contribute:
-
-1.  Explore the repository and review the available documentation.
-2.  Identify a specific technical or documentation improvement.
-3.  Open an issue to discuss the proposed change.
-4.  Submit a pull request with a clear description of the contribution.
-5.  Include relevant calculations, references, or test results where
-    appropriate.
-
-Contributions should be clearly documented and supported by sound
-technical reasoning.
-
-## 14. License
-
-This repository is distributed under the **MIT License**. See the
-[`LICENSE`](LICENSE) file for the complete license text.
-
-## 15. Acknowledgements
-
-Developed by **Molecuspark**, an engineering and innovation team from
-Bangladesh.
-
-PADMA-POWER represents an ongoing exploration of renewable-energy
-engineering, mechanical design, fluid mechanics, and sustainable
-technological innovation.
-
-------------------------------------------------------------------------
-
-```{=html}
-<p align="center">
-```
-`<strong>`{=html}PADMA-POWER`</strong>`{=html}`<br>`{=html} Harnessing
-the River. Powering the Future.`<br>`{=html}`<br>`{=html}
-`<a href="https://github.com/molecuspark/padmapower">`{=html}GitHub
-Repository`</a>`{=html}
-```{=html}
-</p>
-```
+**Developed by Molecuspark — Bangladesh**  
+[GitHub repository](https://github.com/molecuspark/padmapower)
