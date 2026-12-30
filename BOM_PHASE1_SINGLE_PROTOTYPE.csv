@@ -1,0 +1,20 @@
+item,component,qty,unit,estimated_total_bdt,budget_type,notes
+1,Small helical hydro rotor and hub (3D printed),1,set,2500,Fabrication allowance,One small experimental rotor; geometry requires testing.
+2,Shaft and couplers,1,set,1200,Market allowance,Select dimensions to match rotor and generator.
+3,16:1 compound gearbox parts and housing,1,set,6500,Fabrication allowance,Two-mesh compound gearbox concept; not performance validated.
+4,DC generator (A2212 candidate),1,pcs,2200,Market allowance,Output must be tested under load; KV is not a power rating.
+5,Small solar panel,1,pcs,4500,Market allowance,Confirm rated voltage and current before purchase.
+6,ESP32 development board,1,pcs,650,Budget allowance,Monitoring controller.
+7,INA219 voltage/current sensor,1,pcs,450,Market allowance,Verify exact board and shunt rating.
+8,DC-DC power conditioning,1,set,1800,Market allowance,Select after measuring generator and PV output ranges.
+9,Rectifier and reverse-current protection,1,set,900,Market allowance,Choose topology after source characterization.
+10,Fuses,holders and switches,1,set,700,Market allowance,Low-voltage protection.
+11,Small LED / resistive demonstration load,1,set,500,Market allowance,For controlled low-voltage tests.
+12,Compact flotation frame and pontoons,1,set,8500,Fabrication allowance,Controlled demonstration only; not river deployment.
+13,Bearings and support hardware,1,set,1800,Market allowance,Confirm shaft and load requirements.
+14,Wires, connectors and enclosure,1,set,1800,Market allowance,Keep electronics dry.
+15,Fasteners and fabrication consumables,1,set,1400,Market allowance,Workshop supplies.
+16,Assembly and workshop allowance,1,job,5000,Workshop allowance,Local fabrication estimate.
+17,Transport and delivery,1,lot,1800,Logistics allowance,Estimate only.
+18,Contingency reserve,1,lot,3589,Reserved allocation,Price changes and missing small parts.
+TOTAL,One small complete prototype,,,49789,Planning cap,Approx USD 398 at BDT 125 per USD; estimates, not supplier quotations.
