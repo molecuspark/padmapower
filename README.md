@@ -1,137 +1,108 @@
 # PADMA-POWER
 
-**River-based hybrid hydrokinetic and solar energy research project**
+**A floating hybrid renewable-energy research concept combining river-current hydrokinetic generation with solar photovoltaic power.**
 
-> Harnessing the river. Exploring practical renewable energy.
+> Harnessing the River. Powering the Future.
 
-PADMA-POWER is an engineering research project by **Molecuspark, Bangladesh**. It investigates the concept of generating electricity from moving river water using helical vertical-axis turbines, with solar photovoltaic (PV) generation as a supplementary source.
+[![Project](https://img.shields.io/badge/Project-Renewable%20Energy-16A085)](https://github.com/molecuspark/padmapower)
+[![CAD](https://img.shields.io/badge/CAD-3D%20Design-6C5CE7)](02_3D_Models)
+[![Status](https://img.shields.io/badge/Status-Research%20%26%20Development-orange)](#project-status)
 
-The project is currently in the **research, CAD development and prototype-planning stage**. The designs and calculations are preliminary; measured performance and river-deployment suitability have not yet been demonstrated.
+## Overview
 
----
+PADMA-POWER investigates a small floating system that converts part of the kinetic energy in flowing water into mechanical rotation and then electricity. A solar PV source is proposed as a supplementary source. The work currently focuses on research, CAD development, preliminary engineering checks, and planning a controlled prototype.
 
-## Project at a glance
-
-- **Hydrokinetic concept:** Helical vertical-axis turbine(s) driven by river current.
-- **Platform concept:** Floating twin-pontoon structure.
-- **Hybrid source:** Hydrokinetic generation plus supplementary solar PV.
-- **Mechanical system:** Rotor, shaft, bearings, drivetrain and generator.
-- **Electronics concept:** Power conditioning and low-voltage monitoring.
-- **Current storage approach:** No battery storage in the current concept.
+The project is inspired by river conditions in Bangladesh, including the Padma River. It is not a completed or approved river installation.
 
 ## How it works
 
 ```text
-Moving water ──> Helical rotor ──> Shaft / drivetrain ──> Generator ──┐
-                                                                    ├─> Protected,
-Solar PV ────────────────────────────────────────────────────────────┘   regulated output
-                                                                         and monitoring
+Moving water -> Helical hydrokinetic rotor -> Shaft / drivetrain
+                                              |
+                                              v
+Solar PV --------------------------------> Power conditioning
+                                              |
+                                              v
+                                  Low-voltage electrical load
+                                              |
+                                              v
+                                  Monitoring / measurements
 ```
 
-The river current turns the hydrokinetic rotor. Mechanical rotation drives a generator, while a PV panel provides a second energy source. Power-conditioning and protection components are required before the sources can supply a common low-voltage load. The final electrical architecture remains to be designed and tested.
+The hydrokinetic rotor extracts a portion of the kinetic energy in the water. A generator converts mechanical power to electrical power. The solar panel provides a separate supplementary electrical input. The sources require suitable isolation and power conditioning; they must not simply be wired together.
 
-## Three development and budget models
+## Project status
 
-These are **alternative project scopes**, not three systems that must be built at once. All figures are planning estimates in Bangladeshi taka (BDT), not confirmed supplier quotations. USD conversions use an illustrative planning rate of **৳125 = US$1**.
+**Current status: conceptual design and prototype preparation.**
 
-| Model | Scope | Planning budget |
-|---|---|---:|
-| **1. Full main project** | Three-rotor floating-platform research concept with mechanical, solar, electrical and monitoring subsystems | See [full BOM](BOM.csv) |
-| **2. Small complete prototype** | One hydro rotor, 16:1 gearbox concept, DC generator, small PV panel, ESP32 monitoring, protected low-voltage output and compact support / flotation | **৳49,289** (about **US$394**) |
-| **3. Tiny balanced prototype** | Miniature rotor and generator, small PV panel, basic monitoring, LED demonstration load and compact test frame / flotation; no gearbox or battery | **৳15,500** (about **US$124**) |
+- Helical vertical-axis turbine and floating platform concepts have been modelled.
+- A complete assembly STEP export and STL mesh exports are available.
+- A two-mesh compound 16:1 gearbox concept has been modelled separately; its performance has not been validated.
+- Generator output, turbine efficiency, structural durability, flotation and electrical behaviour still require physical testing.
+- No custom PCB has been designed.
+- The native FreeCAD source project (.FCStd) is not yet in the main branch.
 
-Detailed cost files:
-- [Full project bill of materials](BOM.csv)
-- [Model 2 — under US$500 prototype BOM](BOM_PHASE1_SINGLE_PROTOTYPE.csv)
-- [Model 3 — under US$125 tiny prototype BOM](BOM_TINY_UNDER_125.csv)
-- [Budget model explanation and comparison](BUDGET_MODELS.md)
+## Budget models
 
-**Budget note:** The prototype BOMs combine a small number of supplier listing references with allowances for fabrication, parts and logistics. Allowances are not supplier prices. Confirm current stock, specifications, shipping and quotations before purchasing. The full project estimate is especially preliminary and should not be treated as a procurement quote.
+The repository documents three alternative build scopes. Values are planning estimates, not supplier quotations. USD conversions use an illustrative planning rate of BDT 125 per USD.
 
-## Engineering and CAD work
+| Model | Planning budget | Scope |
+|---|---:|---|
+| Full main project | See [full BOM](BOM.csv) | Three-rotor floating concept, PV and supporting systems |
+| Small complete prototype | BDT 49,289 (about $394) | One rotor, gearbox concept, generator, PV and monitoring |
+| Tiny demonstration prototype | BDT 15,500 (about $124) | Miniature rotor, generator, small PV, basic monitoring and LED load |
 
-The repository contains preliminary 3D models and engineering documentation for the conceptual assembly, including turbine, platform and drivetrain work.
+Details: [BUDGET_MODELS.md](BUDGET_MODELS.md), [under-$500 BOM](BOM_PHASE1_SINGLE_PROTOTYPE.csv), and [under-$125 BOM](BOM_TINY_UNDER_125.csv).
 
-- [3D model directory](02_3D_Models/)
-- [STEP assembly](02_3D_Models/STEP/PADMA_POWER_Complete_Assembly.step)
-- [STL assembly mesh](02_3D_Models/STL/PADMA_POWER_Complete_Assembly.stl)
-- [Gearbox design notes](02_3D_Models/Gearbox_16to1/README.md)
-- [Gearbox animation macro](02_3D_Models/Gearbox_16to1/Animate_Gearbox.FCMacro)
-- [Preliminary gearbox geometry report](02_3D_Models/Gearbox_16to1/CHECK_REPORT.txt)
-- [Editable source CAD status](02_3D_Models/FreeCAD/SOURCE_CAD_STATUS.md)
+## Repository map
 
-The 16:1 gearbox is a two-stage compound concept. Its efficiency, load capacity, backlash and durability still require physical validation. STEP and STL files are exchange/mesh formats; they are not a replacement for the native editable FreeCAD source.
-
-## Electronics and software status
-
-The electrical system is still under development. No custom PCB is currently included in the repository. See [electronics and PCB status](Electronics/README.md) for the current documentation.
-
-Any prototype should use appropriate source isolation, fusing, voltage regulation, strain relief and splash protection. Do not connect the solar panel and generator directly together without a suitable power-management circuit.
-
-## Research approach
-
-The project investigates:
-1. Hydrokinetic energy available at different water velocities.
-2. Rotor geometry and rotational behaviour.
-3. Mechanical transmission and generator performance.
-4. Solar-hydro integration and electrical conditioning.
-5. Floating-platform stability and structural loads.
-6. Environmental and practical constraints for river applications.
-
-The theoretical kinetic power in a moving water stream is:
-
-[
-P_{available}=\frac{1}{2}\rho A v^3
-]
-
-A simplified estimate of mechanical power captured by a turbine is:
-
-[
-P_{mechanical}=\frac{1}{2}\rho A v^3 C_p
-]
-
-where `ρ` is water density, `A` is the reference swept area, `v` is water velocity and `Cₚ` is the turbine power coefficient. Actual electrical output is lower after turbine, drivetrain, generator and power-conditioning losses. No output rating is claimed until it is measured.
-
-Any velocity values or calculations in the repository should be treated according to their source and assumptions; modelled inputs are not field measurements.
-
-## Development roadmap
-
-1. Refine the rotor and drivetrain geometry.
-2. Finalize a safe low-voltage electrical architecture.
-3. Build and test the tiny prototype.
-4. Record rotor speed, voltage, current and output power under controlled conditions.
-5. Compare measurements with theoretical estimates.
-6. Improve the design and progress to the under-US$500 prototype.
-7. Complete structural, environmental and site-specific assessments before considering any river installation.
-
-## Safety and limitations
-
-PADMA-POWER is **not a certified product or approved river-deployment system**. The current CAD, budget and calculations are preliminary. Before any water test, verify buoyancy, stability, structural strength, rotating-part guarding, electrical isolation, water ingress protection and safe test conditions. Do not install equipment in the Padma River without appropriate engineering review, permissions and environmental assessment.
-
-## Repository guide
-
-| Path | Contents |
+| Folder / file | Contents |
 |---|---|
-| `01_Report/` | Research reports and project documentation |
-| `02_3D_Models/` | Mechanical CAD exports and model files |
-| `03_Drawings/` | Engineering drawings |
-| `04_Graphs/` | Graphs and analytical visualizations |
-| `05_Images/` | Project images and renders |
-| `06_Simulation/` | Simulation and calculation files |
-| `07_Data/` | Research datasets |
-| `Electronics/` | Electronics and PCB status |
-| `BOM*.csv` | Budget and bill-of-materials files |
-| `JOURNAL.md` | Development journal |
+| [01_Report](01_Report/) | Research and project reports |
+| [02_3D_Models](02_3D_Models/) | STEP, STL and mechanical model files |
+| [03_Drawings](03_Drawings/) | Drawings and engineering diagrams |
+| [04_Graphs](04_Graphs/) | Graphs and analytical visualizations |
+| [05_Images](05_Images/) | Project images and renders |
+| [06_Simulation](06_Simulation/) | Preliminary simulations and calculations |
+| [07_Data](07_Data/) | Research data |
+| [CAD](CAD/) | CAD source and revision material |
+| [Electronics](Electronics/) | Electronics and PCB source status |
+| [BOM.csv](BOM.csv) | Main bill of materials |
+| [JOURNAL.md](JOURNAL.md) | Development journal |
+| [LICENSE](LICENSE) | MIT License |
+
+## Fabrication review checklist
+
+- [x] Root-level [BOM.csv](BOM.csv) with component register and Bangladesh supplier-search references.
+- [x] Complete assembly [STEP](02_3D_Models/STEP/PADMA_POWER_Complete_Assembly.step) and [STL](02_3D_Models/STL/PADMA_POWER_Complete_Assembly.stl) exports.
+- [ ] Native editable FreeCAD source (.FCStd): not yet uploaded; see [CAD source status](02_3D_Models/FreeCAD/SOURCE_CAD_STATUS.md).
+- [ ] Custom PCB schematic, layout and Gerbers: no custom PCB has been designed; see [PCB source status](Electronics/README.md).
+- [ ] Confirm all exported models are organized in the final review folder structure.
+- [x] Root-level [JOURNAL.md](JOURNAL.md) with a project-image reference.
+
+## Engineering limitations and safety
+
+All CAD, calculations and budget figures are preliminary. They do not establish measured electrical output, certified structural strength, hydrodynamic performance, or deployment readiness. River current, debris, sediment, navigation, mooring, ecosystem effects and local permissions must be assessed before any field deployment.
+
+Prototype testing should begin at low voltage in a controlled, supervised environment. Check flotation and stability, water ingress protection, electrical isolation, fusing and mechanical loads before any water test. Do not deploy this prototype in the Padma River based only on the current design package.
+
+## Development priorities
+
+1. Upload the actual editable FreeCAD source and dependencies.
+2. Finalize the small prototype mechanical and electrical design.
+3. Build and test a controlled prototype.
+4. Record rotor speed, voltage, current and output power under repeatable conditions.
+5. Compare measurements with calculations and refine the design.
+6. Investigate CFD, structural durability and environmental constraints.
 
 ## Contributing
 
-Technical feedback, design suggestions and research collaboration are welcome. Please open an issue to discuss substantial changes, or submit a pull request with a clear description and supporting calculations, references or test results.
+Technical feedback, documented design improvements and research collaboration are welcome. Open an issue before substantial changes, and include calculations, references or test results where relevant.
 
 ## License
 
-This repository is distributed under the MIT License. See [LICENSE](LICENSE) for details.
+Distributed under the [MIT License](LICENSE).
 
 ---
 
-**Developed by Molecuspark — Bangladesh**  
-[GitHub repository](https://github.com/molecuspark/padmapower)
+**Developed by Molecuspark — Bangladesh.**
