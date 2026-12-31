@@ -1,0 +1,15 @@
+item,description,quantity,unit_price_bdt,line_total_bdt,price_status,source_note
+D1-D6 + spares,1N5817 or 1N5819 Schottky diode,8,3,24,Listed,PDF page 6 lists 6 plus 2 spare
+U1,TP4056 Type-C charger with protection,1,40,40,Listed,PDF page 6
+B1 holder,Single-cell 18650 holder,1,40,40,Listed,PDF page 6
+B1 cell,18650 Li-ion cell,1,95,95,Listed,PDF page 6; verify brand and capacity
+U2/U3,0.9-5V to 5V USB boost converter,2,50,100,Listed,PDF page 6
+BRD1,400-point breadboard,1,79,79,Listed,PDF page 6
+LED1-5,LED pack,1,5,5,Listed,PDF page 6
+R1,10k ohm resistor pack,1,5,5,Listed,PDF page 6
+C1,4700uF 10V/16V capacitor,1,,TBD,Not priced,PDF page 6; voltage rating to be verified
+ZD1,1N4733A 5.1V 1W zener,1,,TBD,Not priced,PDF page 6
+F1/SW1,Switch fuse holder and 1A fuse,1 set,,TBD,Not priced,PDF page 6
+W1,USB-A to Type-C cable and wires,1,,TBD,Not priced,PDF page 6
+TOOLS,Multimeter and soldering set,As needed,,TBD,Optional/not priced,PDF page 6
+TOTAL_KNOWN,Known-price subtotal only,,,,388,Excludes all TBD items and optional tools
