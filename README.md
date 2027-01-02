@@ -36,7 +36,8 @@ The hydrokinetic rotor extracts a portion of the kinetic energy in the water. A 
 **Current status: conceptual design and prototype preparation.**
 
 - Helical vertical-axis turbine and floating platform concepts have been modelled.
-- A complete assembly STEP export and STL mesh exports are available.
+- The full assembly STEP and STL exports are stored under `02_3D_Models/STEP/` and `02_3D_Models/STL/`.
+- The editable FreeCAD master source is available in the project archive as `PADMA_POWER_MASTER_R2.FCStd`; it still needs to be uploaded as a standalone repository file.
 - A two-mesh compound 16:1 gearbox concept has been modelled separately; its performance has not been validated.
 - Generator output, turbine efficiency, structural durability, flotation and electrical behaviour still require physical testing.
 - No custom PCB has been designed.
@@ -74,10 +75,10 @@ Details: [BUDGET_MODELS.md](BUDGET_MODELS.md), [under-$500 BOM](BOM_PHASE1_SINGL
 ## Fabrication review checklist
 
 - [x] Root-level [BOM.csv](BOM.csv) with component register and Bangladesh supplier-search references.
-- [x] Complete assembly [STEP](02_3D_Models/STEP/PADMA_POWER_Complete_Assembly.step) and [STL](02_3D_Models/STL/PADMA_POWER_Complete_Assembly.stl) exports.
-- [ ] Native editable FreeCAD source (.FCStd): not yet uploaded; see [CAD source status](02_3D_Models/FreeCAD/SOURCE_CAD_STATUS.md).
+- [x] Complete assembly [STEP](02_3D_Models/STEP/PADMA_POWER_Complete_Assembly.step) and [STL](02_3D_Models/STL/PADMA_POWER_Complete_Assembly.stl) exports are in the model folders.
+- [ ] Native editable FreeCAD source: upload [`PADMA_POWER_MASTER_R2.FCStd`](02_3D_Models/FreeCAD/PADMA_POWER_MASTER_R2.FCStd) from the supplied `PADMA_POWER_MASTER_R2.zip`; see [CAD source upload instructions](02_3D_Models/FreeCAD/SOURCE_CAD_STATUS.md).
 - [ ] Custom PCB schematic, layout and Gerbers: no custom PCB has been designed; see [PCB source status](Electronics/README.md).
-- [ ] Confirm all exported models are organized in the final review folder structure.
+- [x] Full assembly STEP and STL exports are organized in dedicated folders.
 - [x] Root-level [JOURNAL.md](JOURNAL.md) with a project-image reference.
 
 ## Engineering limitations and safety
