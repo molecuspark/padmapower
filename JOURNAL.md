@@ -2,11 +2,11 @@
 
 > Each entry includes a project image. Dates describe the documented work period; hours are estimates and should be corrected if the actual time differs.
 
-## 2026-12-27 — Gearbox Design and 16:1 Transmission Assembly
+## December 27, 2026: Gearbox Design and 16:1 Transmission Assembly
 
 Developed the PADMA-POWER gearbox CAD concept and assembled a two-mesh compound gear arrangement. The transmission uses a 48-tooth gear driving a 12-tooth pinion, with a coaxial 48-tooth gear driving a second 12-tooth pinion, giving a theoretical 16:1 speed increase. The model includes the housing plates, support pillars, bearing holders, spacers, rotor-side components and an A2212 motor mounting concept. The assembly and export files were prepared for further review. The ratio is theoretical; physical operation, torque capacity, efficiency, backlash, bearing loads and generator output have not yet been validated.
 
-**Image:** [PADMA-POWER 3D concept preview](05_Images/PADMA_POWER_3D_Concept_Preview.png)
+![PADMA-POWER 3D concept preview](05_Images/PADMA_POWER_3D_Concept_Preview.png)
 
 **Related files:**
 - [Gearbox documentation](02_3D_Models/Gearbox_16to1/README.md)
@@ -15,7 +15,7 @@ Developed the PADMA-POWER gearbox CAD concept and assembled a two-mesh compound 
 
 **Estimated effort:** 2.5 hours (confirm against actual time).
 
-## 2026-12-31 — Three-Phase Generator and Low-Voltage Power Design
+## December 31, 2026: Three-Phase Generator and Low-Voltage Power Design
 
 Prepared a six-page electronics design sheet for the PADMA-POWER generator-to-load system. The concept documents an A2212 three-phase generator candidate, a six-diode bridge rectifier with smoothing capacitor and 5.1V zener option, and a separate voltage-doubler alternative for very low measured generator voltage. It also maps a 5V boost stage, TP4056 single-cell charging/protection module, one 18650 cell, a fused output path, a second 5V converter and an LED/USB demonstration load.
 
