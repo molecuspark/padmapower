@@ -43,6 +43,15 @@ The hydrokinetic rotor extracts a portion of the kinetic energy in the water. A 
 - No custom PCB has been designed.
 - The native FreeCAD source project (.FCStd) is not yet in the main branch.
 
+## Onshape CAD models
+
+The following live Onshape documents are provided as browser-viewable CAD references for the current model work:
+
+- **Assembly — Turbine Mode:** [Open the Onshape turbine-mode assembly](https://cad.onshape.com/documents/467b94a8369637a89d8fdf1c/w/7bf6034e2beb11711a355ee7/e/56e67f134a28d5a157e3ff1e)
+- **Additional Onshape CAD document:** [Open the second Onshape CAD document](https://cad.onshape.com/documents/e4d543009df1291a6383d308/w/6e7701ecebe61a193ec2eeeb/e/b0a354779b14cde793a4db44)
+
+These links open the documents in Onshape. They are reference links and do not replace the native editable FreeCAD source files or the repository's downloadable STEP/STL exports.
+
 ## Budget models
 
 The repository documents three alternative build scopes. Values are planning estimates, not supplier quotations. USD conversions use an illustrative planning rate of BDT 125 per USD.
